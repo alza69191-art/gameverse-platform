@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T15:26:46.566Z",
+  "generatedAt": "2026-12-07T15:19:54.825Z",
   "sources": {
     "openGames": 0,
     "sorcade": 565,
-    "freeToGame": 416
+    "freeToGame": 417
   },
-  "total": 981,
+  "total": 982,
   "notice": "Discovery metadata only. Free-to-play does not mean open-source or redistributable. All records are unverified; follow the source link and check publisher, regional availability, licence, assets and current download terms before hosting files.",
   "items": [
     {
@@ -9351,6 +9351,22 @@
       "source": "FreeToGame discovery catalogue",
       "sourceUrl": "https://www.freetogame.com/pwi",
       "downloadUrl": "https://www.freetogame.com/open/pwi",
+      "license": "Proprietary / free-to-play; publisher terms apply",
+      "verified": false,
+      "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "freetogame-657",
+      "title": "Petit Planet",
+      "category": "Simulation",
+      "kind": "game",
+      "platform": [
+        "Windows"
+      ],
+      "description": "An adorable free-to-play life sim.",
+      "source": "FreeToGame discovery catalogue",
+      "sourceUrl": "https://www.freetogame.com/petit-planet",
+      "downloadUrl": "https://www.freetogame.com/open/petit-planet",
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
