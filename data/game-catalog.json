@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T15:19:54.825Z",
+  "generatedAt": "2026-12-14T20:51:54.169Z",
   "sources": {
     "openGames": 0,
-    "sorcade": 565,
-    "freeToGame": 417
+    "sorcade": 574,
+    "freeToGame": 418
   },
-  "total": 982,
+  "total": 992,
   "notice": "Discovery metadata only. Free-to-play does not mean open-source or redistributable. All records are unverified; follow the source link and check publisher, regional availability, licence, assets and current download terms before hosting files.",
   "items": [
     {
@@ -1848,6 +1848,23 @@
       "sourceUrl": "https://github.com/nanochess/bootRogue",
       "downloadUrl": "https://github.com/nanochess/bootRogue",
       "license": "BSD-2-Clause",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-bound-to-rot",
+      "title": "Bound to Rot",
+      "category": "rpg / action",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "Linux"
+      ],
+      "description": "Guide a decaying vessel into the depths in a dark western fantasy action RPG. Fight enemies, collect gear and develop your abilities in the early Windows and Linux builds.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/MangasMango/bound-to-rot",
+      "downloadUrl": "https://github.com/MangasMango/bound-to-rot/releases/latest",
+      "license": "GPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
     },
@@ -6032,6 +6049,25 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "sorcade-hearthlight",
+      "title": "Hearthlight",
+      "category": "adventure / rpg",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Fish and garden in a seaside village, then explore dungeons and face bosses in a ten-chapter pixel-art adventure. The playable demo supports solo play and parties of up to eight.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/Hearthlight/hearthlight.github.io",
+      "downloadUrl": "https://github.com/Hearthlight/hearthlight.github.io/releases/latest",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "freetogame-220",
       "title": "Hearthstone: Heroes of Warcraft",
       "category": "Card Game",
@@ -6529,6 +6565,23 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-invade-io",
+      "title": "invade.io",
+      "category": "strategy",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Android"
+      ],
+      "description": "Send troops across real-world maps to capture cities and strongholds, upgrade your army and advance through a solo campaign. Play on the web or Android.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/macarronesc/invade.io",
+      "downloadUrl": "https://macarronesc.github.io/invade.io/download/",
+      "license": "Apache-2.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-isocity",
       "title": "IsoCity",
       "category": "simulation",
@@ -6856,6 +6909,22 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "sorcade-kartoffels",
+      "title": "kartoffels",
+      "category": "educational / simulation",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Write firmware for a virtual potato and program how it moves through a simulated world. Join from a browser or a terminal.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/Patryk27/kartoffels",
+      "downloadUrl": "https://github.com/Patryk27/kartoffels",
+      "license": "GPL-3.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-kaya",
       "title": "Kaya",
       "category": "card-board",
@@ -7083,6 +7152,22 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-kydux",
+      "title": "Kydux",
+      "category": "educational / puzzle",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Write real Python to guide a young wizard through a school of magic. Short lessons and levels let beginners practice variables, conditions and loops.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/othermore/kydux",
+      "downloadUrl": "https://github.com/othermore/kydux",
+      "license": "GPL-3.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "freetogame-322",
@@ -7343,6 +7428,26 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-librecorsa",
+      "title": "LibreCorsa",
+      "category": "racing / simulation",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "description": "Practice, set lap times, and race AI drivers or other players in a browser-based racing simulator with wet tracks, tire temperatures, and wheel force feedback.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/librecorsa/librecorsa",
+      "downloadUrl": "https://librecorsa.org/download",
+      "license": "AGPL-3.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-lila",
       "title": "lichess",
       "category": "card-board",
@@ -7596,6 +7701,22 @@
       "sourceUrl": "https://github.com/Dr-Nekoma/lyceum",
       "downloadUrl": "https://github.com/Dr-Nekoma/lyceum/releases/tag/v0.2.4",
       "license": "Apache-2.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-lycius",
+      "title": "Lycius",
+      "category": "strategy",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Build cities, claim territory and research technologies across eight ages. Play in your browser against AI opponents or with up to four players online.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/fazilaltinel/lycius",
+      "downloadUrl": "https://github.com/fazilaltinel/lycius",
+      "license": "AGPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
     },
@@ -8930,6 +9051,22 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-open-planet",
+      "title": "Open-Planet",
+      "category": "sandbox / simulation",
+      "kind": "game",
+      "platform": [
+        "Windows"
+      ],
+      "description": "Pick a spot on Earth and walk, drive, fly or build in a world generated from real roads, buildings and terrain. The early Windows release includes ready-to-play locations.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/inlighten420/open-planet",
+      "downloadUrl": "https://github.com/inlighten420/open-planet/releases/latest",
+      "license": "AGPL-3.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-gamecode",
       "title": "OpenArena",
       "category": "ألعاب مفتوحة المصدر",
@@ -9324,6 +9461,22 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "freetogame-600",
+      "title": "Path of Exile 2",
+      "category": "MMORPG",
+      "kind": "game",
+      "platform": [
+        "Windows"
+      ],
+      "description": "A free-to-play, next generation sequel to Grinding Gear Games popular action RPG.",
+      "source": "FreeToGame discovery catalogue",
+      "sourceUrl": "https://www.freetogame.com/path-of-exile-2",
+      "downloadUrl": "https://www.freetogame.com/open/path-of-exile-2",
+      "license": "Proprietary / free-to-play; publisher terms apply",
+      "verified": false,
+      "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
       "id": "freetogame-439",
       "title": "PC Futbol Legends",
       "category": "Sports",
@@ -9500,6 +9653,22 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-pitwall",
+      "title": "Pitwall",
+      "category": "racing / simulation",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Take the pit wall as a race engineer. Choose tires, time pit stops and issue team orders for two drivers, then follow race reports and respond by voice or text.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/rajvardhan19/pitwall",
+      "downloadUrl": "https://github.com/rajvardhan19/pitwall",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "sorcade-piu-piu-sh",

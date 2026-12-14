@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T15:19:47.930Z",
+  "generatedAt": "2026-12-14T20:51:45.400Z",
   "source": "F-Droid index-v1.json",
-  "total": 5094,
+  "total": 5145,
   "items": [
     {
       "id": "fdroid-dev.lonami.klooni",
@@ -1410,7 +1410,7 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/app.justyo.android.floss/",
       "downloadUrl": "https://f-droid.org/packages/app.justyo.android.floss/",
-      "license": "MIT",
+      "license": "AGPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -1598,6 +1598,23 @@
       "sourceUrl": "https://f-droid.org/packages/app.maskan.chat/",
       "downloadUrl": "https://f-droid.org/packages/app.maskan.chat/",
       "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-app.matrixrain",
+      "packageName": "app.matrixrain",
+      "title": "app.matrixrain",
+      "category": "Theming",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/app.matrixrain/",
+      "downloadUrl": "https://f-droid.org/packages/app.matrixrain/",
+      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
@@ -4645,6 +4662,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-ca.mattmccormick.phone_sense",
+      "packageName": "ca.mattmccormick.phone_sense",
+      "title": "ca.mattmccormick.phone_sense",
+      "category": "Time Tracker",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/ca.mattmccormick.phone_sense/",
+      "downloadUrl": "https://f-droid.org/packages/ca.mattmccormick.phone_sense/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-ca.momi.lift",
       "packageName": "ca.momi.lift",
       "title": "ca.momi.lift",
@@ -6035,6 +6069,23 @@
       "sourceUrl": "https://f-droid.org/packages/cn.super12138.todo/",
       "downloadUrl": "https://f-droid.org/packages/cn.super12138.todo/",
       "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-cn.yooss.moodiary",
+      "packageName": "cn.yooss.moodiary",
+      "title": "cn.yooss.moodiary",
+      "category": "Mental Health",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/cn.yooss.moodiary/",
+      "downloadUrl": "https://f-droid.org/packages/cn.yooss.moodiary/",
+      "license": "AGPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -10646,6 +10697,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.bartixxx.parked",
+      "packageName": "com.bartixxx.parked",
+      "title": "com.bartixxx.parked",
+      "category": "Navigation",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.bartixxx.parked/",
+      "downloadUrl": "https://f-droid.org/packages/com.bartixxx.parked/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.battor.freshmate",
       "packageName": "com.battor.freshmate",
       "title": "com.battor.freshmate",
@@ -11003,6 +11071,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.binaryunit.aodled",
+      "packageName": "com.binaryunit.aodled",
+      "title": "com.binaryunit.aodled",
+      "category": "System",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.binaryunit.aodled/",
+      "downloadUrl": "https://f-droid.org/packages/com.binaryunit.aodled/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.binauralbeat",
       "packageName": "com.binauralbeat",
       "title": "com.binauralbeat",
@@ -11016,6 +11101,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.binauralbeat/",
       "downloadUrl": "https://f-droid.org/packages/com.binauralbeat/",
       "license": "GPL-2.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.bir.freedium",
+      "packageName": "com.bir.freedium",
+      "title": "com.bir.freedium",
+      "category": "Reading",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.bir.freedium/",
+      "downloadUrl": "https://f-droid.org/packages/com.bir.freedium/",
+      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
@@ -11067,6 +11169,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.bivouac.app/",
       "downloadUrl": "https://f-droid.org/packages/com.bivouac.app/",
       "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.bl4ckswordsman.nightjar",
+      "packageName": "com.bl4ckswordsman.nightjar",
+      "title": "com.bl4ckswordsman.nightjar",
+      "category": "Digital Wellbeing",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.bl4ckswordsman.nightjar/",
+      "downloadUrl": "https://f-droid.org/packages/com.bl4ckswordsman.nightjar/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -13582,6 +13701,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.cryptosafe.app/",
       "downloadUrl": "https://f-droid.org/packages/com.cryptosafe.app/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.cunibongames.recipath",
+      "packageName": "com.cunibongames.recipath",
+      "title": "com.cunibongames.recipath",
+      "category": "Inventory",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.cunibongames.recipath/",
+      "downloadUrl": "https://f-droid.org/packages/com.cunibongames.recipath/",
       "license": "MIT",
       "verified": false,
       "status": "metadata_only"
@@ -16150,6 +16286,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.emberspark.wallet/",
       "downloadUrl": "https://f-droid.org/packages/com.emberspark.wallet/",
       "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.emilioaugust.copypus",
+      "packageName": "com.emilioaugust.copypus",
+      "title": "com.emilioaugust.copypus",
+      "category": "System",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.emilioaugust.copypus/",
+      "downloadUrl": "https://f-droid.org/packages/com.emilioaugust.copypus/",
+      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
@@ -23345,6 +23498,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.jackbarkerapps.openkeep",
+      "packageName": "com.jackbarkerapps.openkeep",
+      "title": "com.jackbarkerapps.openkeep",
+      "category": "Note",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.jackbarkerapps.openkeep/",
+      "downloadUrl": "https://f-droid.org/packages/com.jackbarkerapps.openkeep/",
+      "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.jacquesb.planetario_a",
       "packageName": "com.jacquesb.planetario_a",
       "title": "com.jacquesb.planetario_a",
@@ -23544,6 +23714,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.jarves.mh/",
       "downloadUrl": "https://f-droid.org/packages/com.jarves.mh/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.javimetallab.deadmanshot",
+      "packageName": "com.javimetallab.deadmanshot",
+      "title": "com.javimetallab.deadmanshot",
+      "category": "Emergency Action",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.javimetallab.deadmanshot/",
+      "downloadUrl": "https://f-droid.org/packages/com.javimetallab.deadmanshot/",
       "license": "MIT",
       "verified": false,
       "status": "metadata_only"
@@ -24122,6 +24309,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.js.nowakelock/",
       "downloadUrl": "https://f-droid.org/packages/com.js.nowakelock/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.jsearra.scramblednet",
+      "packageName": "com.jsearra.scramblednet",
+      "title": "com.jsearra.scramblednet",
+      "category": "Puzzle Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.jsearra.scramblednet/",
+      "downloadUrl": "https://f-droid.org/packages/com.jsearra.scramblednet/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -25793,6 +25997,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.legbehindneck.wudict",
+      "packageName": "com.legbehindneck.wudict",
+      "title": "com.legbehindneck.wudict",
+      "category": "Translation & Dictionary",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.legbehindneck.wudict/",
+      "downloadUrl": "https://f-droid.org/packages/com.legbehindneck.wudict/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.leinardi.ubuntucountdownwidget",
       "packageName": "com.leinardi.ubuntucountdownwidget",
       "title": "com.leinardi.ubuntucountdownwidget",
@@ -25891,6 +26112,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.lfjsoftworks.drift/",
       "downloadUrl": "https://f-droid.org/packages/com.lfjsoftworks.drift/",
       "license": "AGPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.libbin.wavewall",
+      "packageName": "com.libbin.wavewall",
+      "title": "com.libbin.wavewall",
+      "category": "Wallpaper",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.libbin.wavewall/",
+      "downloadUrl": "https://f-droid.org/packages/com.libbin.wavewall/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -28139,6 +28377,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.miroir",
+      "packageName": "com.miroir",
+      "title": "com.miroir",
+      "category": "Cast",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.miroir/",
+      "downloadUrl": "https://f-droid.org/packages/com.miroir/",
+      "license": "MPL-2.0",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.mishiranu.dashchan",
       "packageName": "com.mishiranu.dashchan",
       "title": "com.mishiranu.dashchan",
@@ -29057,6 +29312,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.naqbu.app",
+      "packageName": "com.naqbu.app",
+      "title": "com.naqbu.app",
+      "category": "Role-Playing Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.naqbu.app/",
+      "downloadUrl": "https://f-droid.org/packages/com.naqbu.app/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.nathanatos.Cuppa",
       "packageName": "com.nathanatos.Cuppa",
       "title": "com.nathanatos.Cuppa",
@@ -29171,6 +29443,40 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.neatcode.tabgreater/",
       "downloadUrl": "https://f-droid.org/packages/com.neatcode.tabgreater/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.neddy.nnotes",
+      "packageName": "com.neddy.nnotes",
+      "title": "com.neddy.nnotes",
+      "category": "Note",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.neddy.nnotes/",
+      "downloadUrl": "https://f-droid.org/packages/com.neddy.nnotes/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.nekospeak.tts",
+      "packageName": "com.nekospeak.tts",
+      "title": "com.nekospeak.tts",
+      "category": "Text to Speech",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.nekospeak.tts/",
+      "downloadUrl": "https://f-droid.org/packages/com.nekospeak.tts/",
       "license": "GPL-3.0-or-later",
       "verified": false,
       "status": "metadata_only"
@@ -30842,6 +31148,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.oneimpossiblethingatatime.minimalprimitives",
+      "packageName": "com.oneimpossiblethingatatime.minimalprimitives",
+      "title": "com.oneimpossiblethingatatime.minimalprimitives",
+      "category": "Puzzle Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.oneimpossiblethingatatime.minimalprimitives/",
+      "downloadUrl": "https://f-droid.org/packages/com.oneimpossiblethingatatime.minimalprimitives/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.open_usos",
       "packageName": "com.open_usos",
       "title": "com.open_usos",
@@ -31811,6 +32134,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.phonegolf.app",
+      "packageName": "com.phonegolf.app",
+      "title": "com.phonegolf.app",
+      "category": "Casual Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.phonegolf.app/",
+      "downloadUrl": "https://f-droid.org/packages/com.phonegolf.app/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.phonepvr.friends",
       "packageName": "com.phonepvr.friends",
       "title": "com.phonepvr.friends",
@@ -32083,6 +32423,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.pleaseinconvenienceme.pim",
+      "packageName": "com.pleaseinconvenienceme.pim",
+      "title": "com.pleaseinconvenienceme.pim",
+      "category": "Digital Wellbeing",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.pleaseinconvenienceme.pim/",
+      "downloadUrl": "https://f-droid.org/packages/com.pleaseinconvenienceme.pim/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.plexer0.nitter",
       "packageName": "com.plexer0.nitter",
       "title": "com.plexer0.nitter",
@@ -32095,6 +32452,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.plexer0.nitter/",
       "downloadUrl": "https://f-droid.org/packages/com.plexer0.nitter/",
+      "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.plhery.peekdeliverytracker",
+      "packageName": "com.plhery.peekdeliverytracker",
+      "title": "com.plhery.peekdeliverytracker",
+      "category": "Internet",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.plhery.peekdeliverytracker/",
+      "downloadUrl": "https://f-droid.org/packages/com.plhery.peekdeliverytracker/",
       "license": "AGPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -32550,7 +32924,7 @@
       "platform": [
         "Android"
       ],
-      "description": "Read4SpeechExperiments allows obtaining voice samples for experiments in automatic speech recognition. The set of sentences to read can be showed to the speakers by text or by images. Speakers can send the recorded speech utterances by using any communication application availabl",
+      "description": "",
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.prhlt.aemus.Read4SpeechExperiments/",
       "downloadUrl": "https://f-droid.org/packages/com.prhlt.aemus.Read4SpeechExperiments/",
@@ -33047,7 +33421,7 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.rabbitcompany.passky/",
       "downloadUrl": "https://f-droid.org/packages/com.rabbitcompany.passky/",
-      "license": "GPL-3.0-only",
+      "license": "EUPL-1.2",
       "verified": false,
       "status": "metadata_only"
     },
@@ -34038,6 +34412,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.rootmyandroid",
+      "packageName": "com.rootmyandroid",
+      "title": "com.rootmyandroid",
+      "category": "Security",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.rootmyandroid/",
+      "downloadUrl": "https://f-droid.org/packages/com.rootmyandroid/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.roozbehzarei.filester",
       "packageName": "com.roozbehzarei.filester",
       "title": "com.roozbehzarei.filester",
@@ -34288,7 +34679,7 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.rtneg.kyuubimask/",
       "downloadUrl": "https://f-droid.org/packages/com.rtneg.kyuubimask/",
-      "license": "Apache-2.0",
+      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
@@ -34339,6 +34730,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.ruizlenato.karabau/",
       "downloadUrl": "https://f-droid.org/packages/com.ruizlenato.karabau/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.rws.kittylauncher",
+      "packageName": "com.rws.kittylauncher",
+      "title": "com.rws.kittylauncher",
+      "category": "Launcher",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.rws.kittylauncher/",
+      "downloadUrl": "https://f-droid.org/packages/com.rws.kittylauncher/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -35738,6 +36146,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.sidhant.colorstack",
+      "packageName": "com.sidhant.colorstack",
+      "title": "com.sidhant.colorstack",
+      "category": "Casual Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.sidhant.colorstack/",
+      "downloadUrl": "https://f-droid.org/packages/com.sidhant.colorstack/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.sidhant.dailycrossword",
       "packageName": "com.sidhant.dailycrossword",
       "title": "com.sidhant.dailycrossword",
@@ -35818,6 +36243,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.sidhant.flow/",
       "downloadUrl": "https://f-droid.org/packages/com.sidhant.flow/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.sidhant.goose",
+      "packageName": "com.sidhant.goose",
+      "title": "com.sidhant.goose",
+      "category": "Casual Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.sidhant.goose/",
+      "downloadUrl": "https://f-droid.org/packages/com.sidhant.goose/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -35976,6 +36418,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.sidhant.mistycube",
+      "packageName": "com.sidhant.mistycube",
+      "title": "com.sidhant.mistycube",
+      "category": "Casual Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.sidhant.mistycube/",
+      "downloadUrl": "https://f-droid.org/packages/com.sidhant.mistycube/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.sidhant.nonogram",
       "packageName": "com.sidhant.nonogram",
       "title": "com.sidhant.nonogram",
@@ -36124,6 +36583,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.sidhant.shikaku/",
       "downloadUrl": "https://f-droid.org/packages/com.sidhant.shikaku/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.sidhant.sikka",
+      "packageName": "com.sidhant.sikka",
+      "title": "com.sidhant.sikka",
+      "category": "Wallet",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.sidhant.sikka/",
+      "downloadUrl": "https://f-droid.org/packages/com.sidhant.sikka/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -38152,6 +38628,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.tempestian.mewori",
+      "packageName": "com.tempestian.mewori",
+      "title": "com.tempestian.mewori",
+      "category": "Calendar & Agenda",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.tempestian.mewori/",
+      "downloadUrl": "https://f-droid.org/packages/com.tempestian.mewori/",
+      "license": "Apache-2.0",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.tengu.sharetoclipboard",
       "packageName": "com.tengu.sharetoclipboard",
       "title": "com.tengu.sharetoclipboard",
@@ -39189,6 +39682,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.tracker.momentum",
+      "packageName": "com.tracker.momentum",
+      "title": "com.tracker.momentum",
+      "category": "Task",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.tracker.momentum/",
+      "downloadUrl": "https://f-droid.org/packages/com.tracker.momentum/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.trapplab.nfc_radio",
       "packageName": "com.trapplab.nfc_radio",
       "title": "com.trapplab.nfc_radio",
@@ -39219,6 +39729,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.trapplab.update_checker/",
       "downloadUrl": "https://f-droid.org/packages/com.trapplab.update_checker/",
       "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.trebuchetdynamics.fractal.forge",
+      "packageName": "com.trebuchetdynamics.fractal.forge",
+      "title": "com.trebuchetdynamics.fractal.forge",
+      "category": "Graphics",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.trebuchetdynamics.fractal.forge/",
+      "downloadUrl": "https://f-droid.org/packages/com.trebuchetdynamics.fractal.forge/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -43757,6 +44284,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/de.baumann.quitsmoking/",
       "downloadUrl": "https://f-droid.org/packages/de.baumann.quitsmoking/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-de.behla.daylight",
+      "packageName": "de.behla.daylight",
+      "title": "de.behla.daylight",
+      "category": "Mental Health",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/de.behla.daylight/",
+      "downloadUrl": "https://f-droid.org/packages/de.behla.daylight/",
       "license": "GPL-3.0-or-later",
       "verified": false,
       "status": "metadata_only"
@@ -48879,6 +49423,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-dev.barakah.app",
+      "packageName": "dev.barakah.app",
+      "title": "dev.barakah.app",
+      "category": "Religion",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.barakah.app/",
+      "downloadUrl": "https://f-droid.org/packages/dev.barakah.app/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-dev.bartuzen.qbitcontroller",
       "packageName": "dev.bartuzen.qbitcontroller",
       "title": "dev.bartuzen.qbitcontroller",
@@ -49440,6 +50001,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-dev.drewing.forgeheat",
+      "packageName": "dev.drewing.forgeheat",
+      "title": "dev.drewing.forgeheat",
+      "category": "Development",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.drewing.forgeheat/",
+      "downloadUrl": "https://f-droid.org/packages/dev.drewing.forgeheat/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-dev.easonhuang.heartwood",
       "packageName": "dev.easonhuang.heartwood",
       "title": "dev.easonhuang.heartwood",
@@ -49469,6 +50047,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/dev.encgallery/",
       "downloadUrl": "https://f-droid.org/packages/dev.encgallery/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-dev.engender.app",
+      "packageName": "dev.engender.app",
+      "title": "dev.engender.app",
+      "category": "Health Manager",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.engender.app/",
+      "downloadUrl": "https://f-droid.org/packages/dev.engender.app/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -49521,6 +50116,23 @@
       "sourceUrl": "https://f-droid.org/packages/dev.forgesworn.cambium/",
       "downloadUrl": "https://f-droid.org/packages/dev.forgesworn.cambium/",
       "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-dev.gaferneira.notificapp",
+      "packageName": "dev.gaferneira.notificapp",
+      "title": "dev.gaferneira.notificapp",
+      "category": "Notification",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.gaferneira.notificapp/",
+      "downloadUrl": "https://f-droid.org/packages/dev.gaferneira.notificapp/",
+      "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -49963,6 +50575,23 @@
       "sourceUrl": "https://f-droid.org/packages/dev.linwood.flow.nightly/",
       "downloadUrl": "https://f-droid.org/packages/dev.linwood.flow.nightly/",
       "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-dev.localtype.keyboard.fdroid",
+      "packageName": "dev.localtype.keyboard.fdroid",
+      "title": "dev.localtype.keyboard.fdroid",
+      "category": "Keyboard & IME",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.localtype.keyboard.fdroid/",
+      "downloadUrl": "https://f-droid.org/packages/dev.localtype.keyboard.fdroid/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -51561,6 +52190,23 @@
       "sourceUrl": "https://f-droid.org/packages/ephemeralwp.safespace/",
       "downloadUrl": "https://f-droid.org/packages/ephemeralwp.safespace/",
       "license": "Unlicense",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-es.aropero.regeventos",
+      "packageName": "es.aropero.regeventos",
+      "title": "es.aropero.regeventos",
+      "category": "Time Tracker",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/es.aropero.regeventos/",
+      "downloadUrl": "https://f-droid.org/packages/es.aropero.regeventos/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -53860,6 +54506,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-fr.ibdjournal.app",
+      "packageName": "fr.ibdjournal.app",
+      "title": "fr.ibdjournal.app",
+      "category": "Health Manager",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/fr.ibdjournal.app/",
+      "downloadUrl": "https://f-droid.org/packages/fr.ibdjournal.app/",
+      "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-fr.ign.geoportail",
       "packageName": "fr.ign.geoportail",
       "title": "fr.ign.geoportail",
@@ -55662,6 +56325,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-in.caffeinelabs.cassettecat",
+      "packageName": "in.caffeinelabs.cassettecat",
+      "title": "in.caffeinelabs.cassettecat",
+      "category": "Local Media Player",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/in.caffeinelabs.cassettecat/",
+      "downloadUrl": "https://f-droid.org/packages/in.caffeinelabs.cassettecat/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-in.codelif.jportal.android",
       "packageName": "in.codelif.jportal.android",
       "title": "in.codelif.jportal.android",
@@ -55891,7 +56571,7 @@
       "platform": [
         "Android"
       ],
-      "description": "The application allows viewing the device screen in your web browser. The main idea is to show your device screen during presentations and demos. No need of any additional software except for this app and a web browser. No annoying ads or pop-ups. It uses MJPEG to encode screen i",
+      "description": "",
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/info.dvkr.screenstream/",
       "downloadUrl": "https://f-droid.org/packages/info.dvkr.screenstream/",
@@ -56405,6 +57085,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/ink.hifuu.rusend_next/",
       "downloadUrl": "https://f-droid.org/packages/ink.hifuu.rusend_next/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-ink.papercraft.app",
+      "packageName": "ink.papercraft.app",
+      "title": "ink.papercraft.app",
+      "category": "Draw",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/ink.papercraft.app/",
+      "downloadUrl": "https://f-droid.org/packages/ink.papercraft.app/",
       "license": "MIT",
       "verified": false,
       "status": "metadata_only"
@@ -58960,6 +59657,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-io.github.kotchwane.arkitekturo",
+      "packageName": "io.github.kotchwane.arkitekturo",
+      "title": "io.github.kotchwane.arkitekturo",
+      "category": "Reading",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/io.github.kotchwane.arkitekturo/",
+      "downloadUrl": "https://f-droid.org/packages/io.github.kotchwane.arkitekturo/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-io.github.kotchwane.bonavortaro",
       "packageName": "io.github.kotchwane.bonavortaro",
       "title": "io.github.kotchwane.bonavortaro",
@@ -60082,6 +60796,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-io.github.r0x4nk.nexnote",
+      "packageName": "io.github.r0x4nk.nexnote",
+      "title": "io.github.r0x4nk.nexnote",
+      "category": "Note",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/io.github.r0x4nk.nexnote/",
+      "downloadUrl": "https://f-droid.org/packages/io.github.r0x4nk.nexnote/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-io.github.rainerwingel.aurallisten",
       "packageName": "io.github.rainerwingel.aurallisten",
       "title": "io.github.rainerwingel.aurallisten",
@@ -61098,6 +61829,23 @@
       "sourceUrl": "https://f-droid.org/packages/io.github.ulysseszh.sunproxy/",
       "downloadUrl": "https://f-droid.org/packages/io.github.ulysseszh.sunproxy/",
       "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-io.github.usernamealreadytakensht.masterclock.app.complete",
+      "packageName": "io.github.usernamealreadytakensht.masterclock.app.complete",
+      "title": "io.github.usernamealreadytakensht.masterclock.app.complete",
+      "category": "Game Helper",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/io.github.usernamealreadytakensht.masterclock.app.complete/",
+      "downloadUrl": "https://f-droid.org/packages/io.github.usernamealreadytakensht.masterclock.app.complete/",
+      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
@@ -64910,6 +65658,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-me.shirobyte42.glosso",
+      "packageName": "me.shirobyte42.glosso",
+      "title": "me.shirobyte42.glosso",
+      "category": "Science & Education",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/me.shirobyte42.glosso/",
+      "downloadUrl": "https://f-droid.org/packages/me.shirobyte42.glosso/",
+      "license": "AGPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-me.sujanpoudel.playdeals",
       "packageName": "me.sujanpoudel.playdeals",
       "title": "me.sujanpoudel.playdeals",
@@ -66057,7 +66822,7 @@
       "platform": [
         "Android"
       ],
-      "description": "This microphone just feeds audio from the phone's mic right out of its speaker, which means you get a horrible screeching feedback noise. However, plug the thing into your computer with a male to male headphone jack and your phone becomes a PC mic.",
+      "description": "",
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/net.bitplane.android.microphone/",
       "downloadUrl": "https://f-droid.org/packages/net.bitplane.android.microphone/",
@@ -66861,6 +67626,23 @@
       "sourceUrl": "https://f-droid.org/packages/net.liujiacai.flauth/",
       "downloadUrl": "https://f-droid.org/packages/net.liujiacai.flauth/",
       "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-net.m4j.ViMusic",
+      "packageName": "net.m4j.ViMusic",
+      "title": "net.m4j.ViMusic",
+      "category": "Online Media Player",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/net.m4j.ViMusic/",
+      "downloadUrl": "https://f-droid.org/packages/net.m4j.ViMusic/",
+      "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -74685,6 +75467,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-org.kristbaum.dacit",
+      "packageName": "org.kristbaum.dacit",
+      "title": "org.kristbaum.dacit",
+      "category": "Educational Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/org.kristbaum.dacit/",
+      "downloadUrl": "https://f-droid.org/packages/org.kristbaum.dacit/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-org.krita",
       "packageName": "org.krita",
       "title": "org.krita",
@@ -79054,6 +79853,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-org.toolforge.como",
+      "packageName": "org.toolforge.como",
+      "title": "org.toolforge.como",
+      "category": "Educational Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/org.toolforge.como/",
+      "downloadUrl": "https://f-droid.org/packages/org.toolforge.como/",
+      "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-org.torproject.torservices",
       "packageName": "org.torproject.torservices",
       "title": "org.torproject.torservices",
@@ -80495,6 +81311,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.ventouxlabs.paperlessgo.nogoogle/",
       "downloadUrl": "https://f-droid.org/packages/com.ventouxlabs.paperlessgo.nogoogle/",
       "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-party.leidinger.couchcookies",
+      "packageName": "party.leidinger.couchcookies",
+      "title": "party.leidinger.couchcookies",
+      "category": "Puzzle Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/party.leidinger.couchcookies/",
+      "downloadUrl": "https://f-droid.org/packages/party.leidinger.couchcookies/",
+      "license": "AGPL-3.0-or-later",
       "verified": false,
       "status": "metadata_only"
     },
@@ -82840,6 +83673,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/sh.ikl.liteshort/",
       "downloadUrl": "https://f-droid.org/packages/sh.ikl.liteshort/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-sh.unlimi.x2vx",
+      "packageName": "sh.unlimi.x2vx",
+      "title": "sh.unlimi.x2vx",
+      "category": "Internet",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/sh.unlimi.x2vx/",
+      "downloadUrl": "https://f-droid.org/packages/sh.unlimi.x2vx/",
       "license": "MIT",
       "verified": false,
       "status": "metadata_only"
@@ -85748,6 +86598,23 @@
       "sourceUrl": "https://f-droid.org/packages/vegabobo.dsusideloader/",
       "downloadUrl": "https://f-droid.org/packages/vegabobo.dsusideloader/",
       "license": "Apache-2.0",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-vibro.navigator.foss",
+      "packageName": "vibro.navigator.foss",
+      "title": "vibro.navigator.foss",
+      "category": "Navigation",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/vibro.navigator.foss/",
+      "downloadUrl": "https://f-droid.org/packages/vibro.navigator.foss/",
+      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
