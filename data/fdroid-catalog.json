@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T20:51:45.400Z",
+  "generatedAt": "2026-12-21T11:48:47.102Z",
   "source": "F-Droid index-v1.json",
-  "total": 5145,
+  "total": 5150,
   "items": [
     {
       "id": "fdroid-dev.lonami.klooni",
@@ -959,7 +959,7 @@
       "id": "fdroid-app.cliphistory",
       "packageName": "app.cliphistory",
       "title": "app.cliphistory",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -1432,6 +1432,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-app.kite",
+      "packageName": "app.kite",
+      "title": "app.kite",
+      "category": "Internet",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/app.kite/",
+      "downloadUrl": "https://f-droid.org/packages/app.kite/",
+      "license": "AGPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-app.knotwork.android",
       "packageName": "app.knotwork.android",
       "title": "app.knotwork.android",
@@ -1605,7 +1622,7 @@
       "id": "fdroid-app.matrixrain",
       "packageName": "app.matrixrain",
       "title": "app.matrixrain",
-      "category": "Theming",
+      "category": "Wallpaper",
       "kind": "app",
       "platform": [
         "Android"
@@ -2370,7 +2387,7 @@
       "id": "fdroid-app.snapfade",
       "packageName": "app.snapfade",
       "title": "app.snapfade",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -3016,7 +3033,7 @@
       "id": "fdroid-ara.memoryguardian",
       "packageName": "ara.memoryguardian",
       "title": "ara.memoryguardian",
-      "category": "Security",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -4815,23 +4832,6 @@
       "status": "metadata_only"
     },
     {
-      "id": "fdroid-ca.snoe.deedum",
-      "packageName": "ca.snoe.deedum",
-      "title": "ca.snoe.deedum",
-      "category": "Browser",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/ca.snoe.deedum/",
-      "downloadUrl": "https://f-droid.org/packages/ca.snoe.deedum/",
-      "license": "GPL-3.0-only",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
       "id": "fdroid-ca.vaults.randomlydie",
       "packageName": "ca.vaults.randomlydie",
       "title": "ca.vaults.randomlydie",
@@ -5940,7 +5940,7 @@
       "id": "fdroid-clavirom.keyboard",
       "packageName": "clavirom.keyboard",
       "title": "clavirom.keyboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -7569,23 +7569,6 @@
       "status": "metadata_only"
     },
     {
-      "id": "fdroid-com.alaskalinuxuser.shipcaptainandcrew",
-      "packageName": "com.alaskalinuxuser.shipcaptainandcrew",
-      "title": "com.alaskalinuxuser.shipcaptainandcrew",
-      "category": "Dice",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "A classic dice game for up to four players! This simple game requires a lot of luck and a very small amount of skill. In times past, this game was used as a gambling or drinking game by sailors and merchants alike. You must procure a ship (6), a captain (5), and a crew (4), the r",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/com.alaskalinuxuser.shipcaptainandcrew/",
-      "downloadUrl": "https://f-droid.org/packages/com.alaskalinuxuser.shipcaptainandcrew/",
-      "license": "Apache-2.0",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
       "id": "fdroid-com.albertobonacina.wassword",
       "packageName": "com.albertobonacina.wassword",
       "title": "com.albertobonacina.wassword",
@@ -7861,7 +7844,7 @@
       "id": "fdroid-com.amnesica.clearclipboard",
       "packageName": "com.amnesica.clearclipboard",
       "title": "com.amnesica.clearclipboard",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -11074,7 +11057,7 @@
       "id": "fdroid-com.binaryunit.aodled",
       "packageName": "com.binaryunit.aodled",
       "title": "com.binaryunit.aodled",
-      "category": "System",
+      "category": "Notification",
       "kind": "app",
       "platform": [
         "Android"
@@ -12995,7 +12978,7 @@
       "id": "fdroid-com.clipvault.app",
       "packageName": "com.clipvault.app",
       "title": "com.clipvault.app",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -14981,6 +14964,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.disctracker.app",
+      "packageName": "com.disctracker.app",
+      "title": "com.disctracker.app",
+      "category": "Sport Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.disctracker.app/",
+      "downloadUrl": "https://f-droid.org/packages/com.disctracker.app/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.divinelink.scenepeek",
       "packageName": "com.divinelink.scenepeek",
       "title": "com.divinelink.scenepeek",
@@ -16293,7 +16293,7 @@
       "id": "fdroid-com.emilioaugust.copypus",
       "packageName": "com.emilioaugust.copypus",
       "title": "com.emilioaugust.copypus",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -19329,6 +19329,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.git.amarradi.leafpad/",
       "downloadUrl": "https://f-droid.org/packages/com.git.amarradi.leafpad/",
       "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.git.amarradi.palatschinkencounter",
+      "packageName": "com.git.amarradi.palatschinkencounter",
+      "title": "com.git.amarradi.palatschinkencounter",
+      "category": "Recipe Manager",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.git.amarradi.palatschinkencounter/",
+      "downloadUrl": "https://f-droid.org/packages/com.git.amarradi.palatschinkencounter/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -22988,23 +23005,6 @@
       "status": "metadata_only"
     },
     {
-      "id": "fdroid-com.indieweb.indigenous",
-      "packageName": "com.indieweb.indigenous",
-      "title": "com.indieweb.indigenous",
-      "category": "Internet",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "An app with extensions for sharing information using your IndieWeb domain or Fediverse account like Mastodon or Pixelfed. More information on https://indiepass.app and https://indieweb.org/IndiePass General Functionality: * Login with IndieWeb domains or Fediverse services. * Ind",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/com.indieweb.indigenous/",
-      "downloadUrl": "https://f-droid.org/packages/com.indieweb.indigenous/",
-      "license": "GPL-3.0-only",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
       "id": "fdroid-com.infomaniak.drive",
       "packageName": "com.infomaniak.drive",
       "title": "com.infomaniak.drive",
@@ -24997,7 +24997,7 @@
       "id": "fdroid-com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
       "packageName": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
       "title": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -25881,7 +25881,7 @@
       "id": "fdroid-com.leanbitlab.leantype",
       "packageName": "com.leanbitlab.leantype",
       "title": "com.leanbitlab.leantype",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -26231,6 +26231,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.lightplanx.xddk/",
       "downloadUrl": "https://f-droid.org/packages/com.lightplanx.xddk/",
       "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.likhithpraveenk.storii",
+      "packageName": "com.likhithpraveenk.storii",
+      "title": "com.likhithpraveenk.storii",
+      "category": "Audiobook",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.likhithpraveenk.storii/",
+      "downloadUrl": "https://f-droid.org/packages/com.likhithpraveenk.storii/",
+      "license": "GPL-3.0-or-later",
       "verified": false,
       "status": "metadata_only"
     },
@@ -32358,7 +32375,7 @@
       "id": "fdroid-com.piotv.keytab",
       "packageName": "com.piotv.keytab",
       "title": "com.piotv.keytab",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -34344,6 +34361,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-com.rogeriodocarmo.morse",
+      "packageName": "com.rogeriodocarmo.morse",
+      "title": "com.rogeriodocarmo.morse",
+      "category": "Science & Education",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.rogeriodocarmo.morse/",
+      "downloadUrl": "https://f-droid.org/packages/com.rogeriodocarmo.morse/",
+      "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-com.roguetemple.hyperroid",
       "packageName": "com.roguetemple.hyperroid",
       "title": "com.roguetemple.hyperroid",
@@ -34602,7 +34636,7 @@
       "id": "fdroid-com.rr.numio.ezhuthola",
       "packageName": "com.rr.numio.ezhuthola",
       "title": "com.rr.numio.ezhuthola",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -36549,6 +36583,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/com.sidhant.queens/",
       "downloadUrl": "https://f-droid.org/packages/com.sidhant.queens/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.sidhant.runny",
+      "packageName": "com.sidhant.runny",
+      "title": "com.sidhant.runny",
+      "category": "Action Game",
+      "kind": "game",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.sidhant.runny/",
+      "downloadUrl": "https://f-droid.org/packages/com.sidhant.runny/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -38648,7 +38699,7 @@
       "id": "fdroid-com.tengu.sharetoclipboard",
       "packageName": "com.tengu.sharetoclipboard",
       "title": "com.tengu.sharetoclipboard",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -39804,7 +39855,7 @@
       "id": "fdroid-com.trianguloy.clipboardeditor",
       "packageName": "com.trianguloy.clipboardeditor",
       "title": "com.trianguloy.clipboardeditor",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -40263,7 +40314,7 @@
       "id": "fdroid-com.tyraen.voicekeyboard",
       "packageName": "com.tyraen.voicekeyboard",
       "title": "com.tyraen.voicekeyboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -40273,6 +40324,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.tyraen.voicekeyboard/",
       "downloadUrl": "https://f-droid.org/packages/com.tyraen.voicekeyboard/",
       "license": "MIT",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-com.tzii.thysttv",
+      "packageName": "com.tzii.thysttv",
+      "title": "com.tzii.thysttv",
+      "category": "Internet",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/com.tzii.thysttv/",
+      "downloadUrl": "https://f-droid.org/packages/com.tzii.thysttv/",
+      "license": "AGPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -40484,7 +40552,7 @@
       "id": "fdroid-com.urik.keyboard",
       "packageName": "com.urik.keyboard",
       "title": "com.urik.keyboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -41878,7 +41946,7 @@
       "id": "fdroid-com.wasimaster.wmkeyboard",
       "packageName": "com.wasimaster.wmkeyboard",
       "title": "com.wasimaster.wmkeyboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -48862,6 +48930,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-de.ueen.antpod",
+      "packageName": "de.ueen.antpod",
+      "title": "de.ueen.antpod",
+      "category": "Multimedia",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/de.ueen.antpod/",
+      "downloadUrl": "https://f-droid.org/packages/de.ueen.antpod/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-de.uni_potsdam.hpi.openmensa",
       "packageName": "de.uni_potsdam.hpi.openmensa",
       "title": "de.uni_potsdam.hpi.openmensa",
@@ -49334,6 +49419,23 @@
       "sourceUrl": "https://f-droid.org/packages/dev.argus/",
       "downloadUrl": "https://f-droid.org/packages/dev.argus/",
       "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-dev.armbat",
+      "packageName": "dev.armbat",
+      "title": "dev.armbat",
+      "category": "Emulator",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.armbat/",
+      "downloadUrl": "https://f-droid.org/packages/dev.armbat/",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
     },
@@ -51041,7 +51143,7 @@
       "id": "fdroid-dev.patrickgold.florisboard",
       "packageName": "dev.patrickgold.florisboard",
       "title": "dev.patrickgold.florisboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -51085,23 +51187,6 @@
       "sourceUrl": "https://f-droid.org/packages/dev.pocketfoundry/",
       "downloadUrl": "https://f-droid.org/packages/dev.pocketfoundry/",
       "license": "GPL-3.0-only",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
-      "id": "fdroid-dev.pranav.applock",
-      "packageName": "dev.pranav.applock",
-      "title": "dev.pranav.applock",
-      "category": "Security",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/dev.pranav.applock/",
-      "downloadUrl": "https://f-droid.org/packages/dev.pranav.applock/",
-      "license": "MIT",
       "verified": false,
       "status": "metadata_only"
     },
@@ -51560,6 +51645,23 @@
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/dev.ukanth.ufirewall/",
       "downloadUrl": "https://f-droid.org/packages/dev.ukanth.ufirewall/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-dev.vic41148.somn",
+      "packageName": "dev.vic41148.somn",
+      "title": "dev.vic41148.somn",
+      "category": "Health Manager",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/dev.vic41148.somn/",
+      "downloadUrl": "https://f-droid.org/packages/dev.vic41148.somn/",
       "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
@@ -55801,7 +55903,7 @@
       "id": "fdroid-helium314.keyboard",
       "packageName": "helium314.keyboard",
       "title": "helium314.keyboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -56673,7 +56775,7 @@
       "platform": [
         "Android"
       ],
-      "description": "Conference program app for the Chaos Communication Congress The 39th Chaos Communication Congress (39C3) takes place in Hamburg on 27–30 Dec 2025, and is the 2025 edition of the annual four-day conference on technology, society and utopia organized by the Chaos Computer Club (CCC",
+      "description": "",
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/info.metadude.android.congress.schedule/",
       "downloadUrl": "https://f-droid.org/packages/info.metadude.android.congress.schedule/",
@@ -58178,6 +58280,23 @@
       "status": "metadata_only"
     },
     {
+      "id": "fdroid-io.github.denis201git.tgspyglass",
+      "packageName": "io.github.denis201git.tgspyglass",
+      "title": "io.github.denis201git.tgspyglass",
+      "category": "Internet",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/io.github.denis201git.tgspyglass/",
+      "downloadUrl": "https://f-droid.org/packages/io.github.denis201git.tgspyglass/",
+      "license": "GPL-3.0-only",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
       "id": "fdroid-io.github.deprec8.enigmadroid",
       "packageName": "io.github.deprec8.enigmadroid",
       "title": "io.github.deprec8.enigmadroid",
@@ -58249,7 +58368,7 @@
       "id": "fdroid-io.github.deweyreed.clipboardcleaner",
       "packageName": "io.github.deweyreed.clipboardcleaner",
       "title": "io.github.deweyreed.clipboardcleaner",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -58895,7 +59014,7 @@
       "id": "fdroid-io.github.gplaider.keliboard",
       "packageName": "io.github.gplaider.keliboard",
       "title": "io.github.gplaider.keliboard",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -59252,7 +59371,7 @@
       "id": "fdroid-io.github.jcastell7.modernt9",
       "packageName": "io.github.jcastell7.modernt9",
       "title": "io.github.jcastell7.modernt9",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -59585,23 +59704,6 @@
       "sourceUrl": "https://f-droid.org/packages/io.github.keco216.clockwork/",
       "downloadUrl": "https://f-droid.org/packages/io.github.keco216.clockwork/",
       "license": "MIT",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
-      "id": "fdroid-io.github.kennethchoinfosec.haven",
-      "packageName": "io.github.kennethchoinfosec.haven",
-      "title": "io.github.kennethchoinfosec.haven",
-      "category": "App Manager",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/io.github.kennethchoinfosec.haven/",
-      "downloadUrl": "https://f-droid.org/packages/io.github.kennethchoinfosec.haven/",
-      "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -61326,7 +61428,7 @@
       "id": "fdroid-io.github.soichi11208.zinna",
       "packageName": "io.github.soichi11208.zinna",
       "title": "io.github.soichi11208.zinna",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -65372,7 +65474,7 @@
       "id": "fdroid-me.lucky.clipeus",
       "packageName": "me.lucky.clipeus",
       "title": "me.lucky.clipeus",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -65780,7 +65882,7 @@
       "id": "fdroid-me.trion.whispertype",
       "packageName": "me.trion.whispertype",
       "title": "me.trion.whispertype",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -66358,7 +66460,7 @@
       "id": "fdroid-nabu.iris.keyboard",
       "packageName": "nabu.iris.keyboard",
       "title": "nabu.iris.keyboard",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -69687,23 +69789,6 @@
       "status": "metadata_only"
     },
     {
-      "id": "fdroid-no.navi.app",
-      "packageName": "no.navi.app",
-      "title": "no.navi.app",
-      "category": "Navigation",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/no.navi.app/",
-      "downloadUrl": "https://f-droid.org/packages/no.navi.app/",
-      "license": "GPL-3.0-or-later",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
       "id": "fdroid-nodo.crogers.exercisereminders",
       "packageName": "nodo.crogers.exercisereminders",
       "title": "nodo.crogers.exercisereminders",
@@ -69904,6 +69989,23 @@
       "sourceUrl": "https://f-droid.org/packages/com.nononsenseapps.notepad/",
       "downloadUrl": "https://f-droid.org/packages/com.nononsenseapps.notepad/",
       "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-norayr.am.photolightmeter",
+      "packageName": "norayr.am.photolightmeter",
+      "title": "norayr.am.photolightmeter",
+      "category": "Calculator",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/norayr.am.photolightmeter/",
+      "downloadUrl": "https://f-droid.org/packages/norayr.am.photolightmeter/",
+      "license": "GPL-3.0-only",
       "verified": false,
       "status": "metadata_only"
     },
@@ -73328,7 +73430,7 @@
       "id": "fdroid-org.fcitx.fcitx5.android.plugin.clipboard_filter",
       "packageName": "org.fcitx.fcitx5.android.plugin.clipboard_filter",
       "title": "org.fcitx.fcitx5.android.plugin.clipboard_filter",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -77252,23 +77354,6 @@
       "status": "metadata_only"
     },
     {
-      "id": "fdroid-org.pocketworkstation.pckeyboard",
-      "packageName": "org.pocketworkstation.pckeyboard",
-      "title": "org.pocketworkstation.pckeyboard",
-      "category": "Keyboard & IME",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "There are about thirty different languages covered, which can be enabled in the settings. For the five-row layout, the keyboard has separate number keys, punctuation in the usual places; tab, ctrl and arrow keys. It is based on the AOSP Gingerbread soft keyboard, so it supports m",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/org.pocketworkstation.pckeyboard/",
-      "downloadUrl": "https://f-droid.org/packages/org.pocketworkstation.pckeyboard/",
-      "license": "Apache-2.0",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
       "id": "fdroid-org.poul.bits.android",
       "packageName": "org.poul.bits.android",
       "title": "org.poul.bits.android",
@@ -77459,7 +77544,7 @@
       "id": "fdroid-org.projectmaxs.module.clipboard",
       "packageName": "org.projectmaxs.module.clipboard",
       "title": "org.projectmaxs.module.clipboard",
-      "category": "System",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"
@@ -81765,10 +81850,27 @@
       "platform": [
         "Android"
       ],
-      "description": "Specific build of Kwik EFIS optimized for use on E-Ink devices. For more details, please see: Kwik EFIS",
+      "description": "",
       "source": "F-Droid official repository",
       "sourceUrl": "https://f-droid.org/packages/player.efis.pfd.ink/",
       "downloadUrl": "https://f-droid.org/packages/player.efis.pfd.ink/",
+      "license": "Apache-2.0",
+      "verified": false,
+      "status": "metadata_only"
+    },
+    {
+      "id": "fdroid-player.efis.pfd.uni",
+      "packageName": "player.efis.pfd.uni",
+      "title": "player.efis.pfd.uni",
+      "category": "Navigation",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "",
+      "source": "F-Droid official repository",
+      "sourceUrl": "https://f-droid.org/packages/player.efis.pfd.uni/",
+      "downloadUrl": "https://f-droid.org/packages/player.efis.pfd.uni/",
       "license": "Apache-2.0",
       "verified": false,
       "status": "metadata_only"
@@ -84545,23 +84647,6 @@
       "status": "metadata_only"
     },
     {
-      "id": "fdroid-com.likhithpraveenk.storii",
-      "packageName": "com.likhithpraveenk.storii",
-      "title": "Storii - audiobookshelf client",
-      "category": "Audiobook",
-      "kind": "app",
-      "platform": [
-        "Android"
-      ],
-      "description": "",
-      "source": "F-Droid official repository",
-      "sourceUrl": "https://f-droid.org/packages/com.likhithpraveenk.storii/",
-      "downloadUrl": "https://f-droid.org/packages/com.likhithpraveenk.storii/",
-      "license": "GPL-3.0-or-later",
-      "verified": false,
-      "status": "metadata_only"
-    },
-    {
       "id": "fdroid-straw.berry",
       "packageName": "straw.berry",
       "title": "straw.berry",
@@ -85704,7 +85789,7 @@
       "id": "fdroid-tribixbite.cleverkeys",
       "packageName": "tribixbite.cleverkeys",
       "title": "tribixbite.cleverkeys",
-      "category": "Keyboard & IME",
+      "category": "Clipboard",
       "kind": "app",
       "platform": [
         "Android"

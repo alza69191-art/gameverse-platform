@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T20:51:54.169Z",
+  "generatedAt": "2026-12-21T11:48:54.156Z",
   "sources": {
     "openGames": 0,
-    "sorcade": 574,
-    "freeToGame": 418
+    "sorcade": 594,
+    "freeToGame": 419
   },
-  "total": 992,
+  "total": 1013,
   "notice": "Discovery metadata only. Free-to-play does not mean open-source or redistributable. All records are unverified; follow the source link and check publisher, regional availability, licence, assets and current download terms before hosting files.",
   "items": [
     {
@@ -62,10 +62,10 @@
     {
       "id": "sorcade-1d-game",
       "title": "1D Game",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "adventure",
       "kind": "game",
       "platform": [
-        "متعدد"
+        "Web"
       ],
       "description": "A first-person game seen through the eyes of a 2D creature, which makes it a 1D game. Reach level 5 without getting a headache (contains flashing colors).",
       "source": "Sorcade open-source game directory",
@@ -83,7 +83,7 @@
       "platform": [
         "Web"
       ],
-      "description": "The original 2048 number puzzle: slide the tiles so matching numbers merge, and try to build a 2048 tile.",
+      "description": "Slide the whole board to double matching tiles. A new number appears after each move, so leave room for the next merge on your way to 2048.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/gabrielecirulli/2048",
       "downloadUrl": "https://github.com/gabrielecirulli/2048",
@@ -604,7 +604,7 @@
         "Web",
         "Windows"
       ],
-      "description": "Allure of the Stars is a near-future Sci-Fi roguelike and tactical squad combat game written in Haskell; please offer feedback, e.g., after trying out the web frontend version at",
+      "description": "A near-future science fiction roguelike with squad tactics, written in Haskell and available in the browser.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/AllureOfTheStars/Allure",
       "downloadUrl": "https://github.com/AllureOfTheStars/Allure/releases/tag/v0.11.0.0",
@@ -955,10 +955,10 @@
     {
       "id": "sorcade-arrow-hero",
       "title": "Arrow Hero",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "action",
       "kind": "game",
       "platform": [
-        "متعدد"
+        "Web"
       ],
       "description": "A minimalist reflex game: match your key presses to an unstoppable stream of arrows.",
       "source": "Sorcade open-source game directory",
@@ -1290,6 +1290,24 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-baghchal",
+      "title": "Baghchal: The Hunt for Goats",
+      "category": "card-board / strategy",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "description": "Four tigers face twenty goats in this traditional board game from Nepal. The tigers capture goats by jumping over them, while the goats win by cutting off every escape route.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/sumn2u/baghchal",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.baghchal.live",
+      "license": "BSD-3-Clause",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-bangbang",
       "title": "BangBang",
       "category": "ألعاب مفتوحة المصدر",
@@ -1457,7 +1475,7 @@
       "platform": [
         "Web"
       ],
-      "description": "⬤▗▚▚▚ Web-based online rhythm action game. Based on HTML5 technologies, React, Redux and Pixi.js.",
+      "description": "Play along to music on your keyboard in this browser rhythm game with online leaderboards.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/bemusic/bemuse",
       "downloadUrl": "https://github.com/bemusic/bemuse/releases/tag/v54.1.0",
@@ -2116,6 +2134,22 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "sorcade-capyduel",
+      "title": "Capy Duel",
+      "category": "fighting / action",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Choose a capybara and send a friend a link for a one-on-one duel. Phones and computers can share an arena, and a training dummy lets you practice your timing while you wait.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/benjaminys04/capyduel",
+      "downloadUrl": "https://github.com/benjaminys04/capyduel",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-card-game-simulator",
       "title": "Card Game Simulator",
       "category": "card-board",
@@ -2171,7 +2205,7 @@
     {
       "id": "sorcade-phaser-catch-the-cat",
       "title": "Catch the Cat（捉住小猫）",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "puzzle",
       "kind": "game",
       "platform": [
         "Web"
@@ -2212,6 +2246,22 @@
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/countable/cats-of-jasnah",
       "downloadUrl": "https://github.com/countable/cats-of-jasnah",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-cdmx-eagle",
+      "title": "CDMX Eagle",
+      "category": "simulation / racing",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Skim the canals of an imagined Tenochtitlan in 1519 as an eagle. Switch between arcade and realistic flight. A WebGPU desktop browser and an initial download of about 305 MB are required.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/nim442/cdmx-eagle",
+      "downloadUrl": "https://github.com/nim442/cdmx-eagle",
       "license": "MIT",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -2565,7 +2615,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Classic 8 Ball pool game written in JavaScript",
+      "description": "Play eight-ball pool in your browser against the computer or a friend.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/henshmi/Classic-Pool-Game",
       "downloadUrl": "https://github.com/henshmi/Classic-Pool-Game",
@@ -2901,12 +2951,14 @@
       "category": "sandbox",
       "kind": "game",
       "platform": [
-        "متعدد"
+        "Windows",
+        "macOS",
+        "Linux"
       ],
-      "description": "A simple Minecraft clone written in C using modern OpenGL (shaders).",
+      "description": "Fly over generated terrain, put up walls and turn blocks into signs or lights. Save builds offline or join a separately hosted server.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/fogleman/Craft",
-      "downloadUrl": "https://github.com/fogleman/Craft/releases/tag/v1.0",
+      "downloadUrl": "https://www.michaelfogleman.com/craft/",
       "license": "MIT",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -3063,7 +3115,7 @@
       "platform": [
         "Web"
       ],
-      "description": "A puzzle game inspired by functional programming",
+      "description": "Combine functions to transform a row of cubes into the target pattern in this functional programming puzzle.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/sharkdp/cube-composer",
       "downloadUrl": "https://github.com/sharkdp/cube-composer",
@@ -3102,6 +3154,23 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-cubit",
+      "title": "Cubit",
+      "category": "puzzle",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Android"
+      ],
+      "description": "Rotate a cube and slide blocking arrows away to free the pink one. Play daily and shared puzzles online, or try more difficulty settings and puzzle packs on Android.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/taynotfound/cubit",
+      "downloadUrl": "https://github.com/taynotfound/cubit/releases/tag/v1.11.0",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "sorcade-cubyz",
@@ -3919,7 +3988,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Draw what you see, and guess what your friends drew",
+      "description": "Alternate drawing prompts and guessing other players’ drawings in a multiplayer game of telephone.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/tannerkrewson/drawphone",
       "downloadUrl": "https://github.com/tannerkrewson/drawphone",
@@ -5069,7 +5138,7 @@
         "Windows",
         "Web"
       ],
-      "description": "A suite of 300+ minimalist puzzle games built with Flutter. Leave a 🌟 to show your support",
+      "description": "Explore over 300 minimalist puzzles in a cross-platform collection built with Flutter.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/sidhant947/Puzzle",
       "downloadUrl": "https://github.com/sidhant947/Puzzle/releases/tag/V2.0.6",
@@ -5410,7 +5479,7 @@
       "platform": [
         "Web"
       ],
-      "description": "GeoGuess is an open-source geography game with Google Map StreetView. You can play solo or with your friends simultaneously.",
+      "description": "Use clues in street views to guess your location, alone or at the same time as your friends.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/GeoGuess/GeoGuess",
       "downloadUrl": "https://github.com/GeoGuess/GeoGuess/releases/tag/v1.1.0",
@@ -5891,7 +5960,7 @@
     {
       "id": "sorcade-guitar-bro",
       "title": "Guitar Bro",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "educational",
       "kind": "game",
       "platform": [
         "Web"
@@ -6049,6 +6118,22 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "sorcade-hearth-and-levy",
+      "title": "Hearth & Levy",
+      "category": "strategy / simulation",
+      "kind": "game",
+      "platform": [
+        "Windows"
+      ],
+      "description": "Balance firewood, construction and the town watch as households compete for workers. The Windows alpha supports solo play and LAN games with up to four towns.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/SamG-Coder/hearth-and-levy",
+      "downloadUrl": "https://github.com/SamG-Coder/hearth-and-levy/releases/tag/v0.1.0-alpha",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-hearthlight",
       "title": "Hearthlight",
       "category": "adventure / rpg",
@@ -6187,7 +6272,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Hexagonal pipe puzzles: rotate every tile until all the pipes connect into a single network, on several grid types.",
+      "description": "Rotate the tiles to join every pipe into one network. Leave no open ends and make no loops. Start with a small hexagonal grid, then try other shapes.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/gereleth/hexapipes",
       "downloadUrl": "https://github.com/gereleth/hexapipes",
@@ -6332,7 +6417,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱",
+      "description": "A fast-paced top-down multiplayer shooter built in C++, with a browser version.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/TeamHypersomnia/Hypersomnia",
       "downloadUrl": "https://github.com/TeamHypersomnia/Hypersomnia",
@@ -6410,7 +6495,7 @@
       "category": "idle",
       "kind": "game",
       "platform": [
-        "متعدد"
+        "Web"
       ],
       "description": "An idle game about space fleet combat, playable on the web.",
       "source": "Sorcade open-source game directory",
@@ -6547,6 +6632,22 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-inkline-town",
+      "title": "Inkline Town",
+      "category": "simulation / strategy",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Lay roads between wheat fields, mills and bakeries on a new island. When your term as mayor ends, check how population, finances and public approval changed before deciding whether to stay on.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/SandroMaglione/inkline-town",
+      "downloadUrl": "https://github.com/SandroMaglione/inkline-town",
+      "license": "Apache-2.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "sorcade-interplanetary-postal-service",
@@ -7065,7 +7166,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Online Multiplayer Browser Game with Old-School Raycasting Graphics.",
+      "description": "An online multiplayer browser game with a retro raycasting look.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/tsoding/koil",
       "downloadUrl": "https://github.com/tsoding/koil",
@@ -7213,6 +7314,22 @@
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/mchekin/rpg",
       "downloadUrl": "https://github.com/mchekin/rpg/releases/tag/v",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-last-stand",
+      "title": "Last Stand",
+      "category": "action / survival",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "After each wave, leave with your loot or stay for a better haul. Fall in the arena and lose everything you haven’t banked. Fight alone or with up to three friends.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/VictorZakharov/last-stand",
+      "downloadUrl": "https://github.com/VictorZakharov/last-stand",
       "license": "MIT",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -7449,16 +7566,18 @@
     },
     {
       "id": "sorcade-lila",
-      "title": "lichess",
+      "title": "Lichess",
       "category": "card-board",
       "kind": "game",
       "platform": [
-        "Web"
+        "Web",
+        "Android",
+        "iOS"
       ],
-      "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+      "description": "Play chess online and invite a friend to explore different lines on a shared board. Start with a single piece or take on a streak of increasingly difficult puzzles.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/lichess-org/lila",
-      "downloadUrl": "https://github.com/lichess-org/lila/releases/tag/v1.1.0",
+      "downloadUrl": "https://lichess.org/app",
       "license": "AGPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -8121,10 +8240,10 @@
         "macOS",
         "Linux"
       ],
-      "description": "An automation tower-defense RTS: build conveyor belts and factories to produce resources and hold off waves of enemies, with multiplayer.",
+      "description": "Mine copper and lay belts to send it back to base or out to the front line. Build your own maps or join friends across platforms in this factory defense game.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/Anuken/Mindustry",
-      "downloadUrl": "https://github.com/Anuken/Mindustry/releases/tag/v160.7",
+      "downloadUrl": "https://github.com/Anuken/Mindustry/releases/tag/v160.8",
       "license": "GPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -8499,6 +8618,22 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-nations-reforged",
+      "title": "Nations Reforged",
+      "category": "strategy / simulation",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Choose one of 13 nations and build walls, open trade routes and command armies from antiquity to the Enlightenment. Use a desktop keyboard and mouse for the tutorial, skirmishes or multiplayer.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/DandanITman/Nations-Reforged",
+      "downloadUrl": "https://github.com/DandanITman/Nations-Reforged",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "sorcade-nng4",
@@ -9241,7 +9376,7 @@
       "platform": [
         "Web"
       ],
-      "description": "A complete first-person shooter in a single 290 KB HTML file. No build step, no assets, no dependencies beyond three.js from a CDN.",
+      "description": "A three-minute first-person shooter in a single 290 KB web page, with graphics and sounds generated in real time.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/StarKnightt/operation-ironhold",
       "downloadUrl": "https://github.com/StarKnightt/operation-ironhold",
@@ -9322,12 +9457,13 @@
         "Windows",
         "macOS",
         "Linux",
+        "iOS",
         "Android"
       ],
-      "description": "The official open-source osu! client (lazer): click, tap and drag to the rhythm across a huge library of community-made beatmaps.",
+      "description": "Tap circles to the beat, trace sliders as they reverse and spin for bonus points. The open-source lazer client also supports custom rulesets.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/ppy/osu",
-      "downloadUrl": "https://github.com/ppy/osu/releases/tag/2026.1005.0-lazer",
+      "downloadUrl": "https://github.com/ppy/osu/releases/tag/2026.1117.0-lazer",
       "license": "MIT",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -9623,6 +9759,22 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-pippindie",
+      "title": "Pippindie",
+      "category": "card-board / strategy",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Pick one die and pass the other to your opponent. Place it on a 6×6 board to flip adjacent lower dice. A one can even flip a six. Control more spaces when the board fills to win.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/A12N4V/pippindie",
+      "downloadUrl": "https://github.com/A12N4V/pippindie",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "freetogame-246",
       "title": "Pirate 101",
       "category": "MMORPG",
@@ -9898,6 +10050,22 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-powshan",
+      "title": "Powshan",
+      "category": "simulation / adventure",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Clear the field by your cottage and get to know the valley’s seven cats, each with its own habits. Bring three moonflowers to the old well to restore its water, then keep farming at your own pace.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/vyn-7/POWSHAN",
+      "downloadUrl": "https://github.com/vyn-7/POWSHAN",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "freetogame-187",
       "title": "Pox Nora",
       "category": "Card Game",
@@ -9928,6 +10096,22 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-press-it-all",
+      "title": "Press It All",
+      "category": "simulation / sandbox",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Crush cans and other objects in a hydraulic press with 20 items and 41 setups. Release to pause the press, orbit the scene or watch fragments rebound at one-eighth speed.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/saturndec/press-it-all",
+      "downloadUrl": "https://github.com/saturndec/press-it-all/releases/tag/v1.0.0",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "freetogame-502",
@@ -10231,6 +10415,23 @@
       "sourceUrl": "https://github.com/samimsu/queens-game",
       "downloadUrl": "https://github.com/samimsu/queens-game",
       "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-quiet-grid",
+      "title": "Quiet Grid",
+      "category": "puzzle",
+      "kind": "game",
+      "platform": [
+        "Android",
+        "iOS"
+      ],
+      "description": "Solve Sudoku, nonograms, bridges and word puzzles offline. Pick from four difficulty levels or try the daily puzzle.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/lendl/quiet-grid",
+      "downloadUrl": "https://github.com/lendl/quiet-grid#download",
+      "license": "GPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
     },
@@ -10611,7 +10812,7 @@
     {
       "id": "sorcade-moon-rover",
       "title": "Regolith",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "simulation",
       "kind": "game",
       "platform": [
         "Web"
@@ -10761,7 +10962,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Community-based vertical scrolling rhythm game (VSRG) made with Vue.js and canvas (WIP)",
+      "description": "Follow falling notes in a browser rhythm game featuring charts made by the community.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/henryzt/Rhythm-Plus-Music-Game",
       "downloadUrl": "https://github.com/henryzt/Rhythm-Plus-Music-Game",
@@ -10924,7 +11125,7 @@
       "category": "puzzle",
       "kind": "game",
       "platform": [
-        "متعدد"
+        "Web"
       ],
       "description": "A coding game for kids: use block-based code to guide cute little robots through challenges.",
       "source": "Sorcade open-source game directory",
@@ -11375,6 +11576,22 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "sorcade-salmon-run",
+      "title": "Salmon Run",
+      "category": "action / simulation",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Steer a salmon fillet through rapids. Dive beneath fallen trees, leap out of the river or let go to drift. Requires a WebGPU browser.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/petergpt/salmon-run",
+      "downloadUrl": "https://github.com/petergpt/salmon-run/releases/tag/v1.1.0",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-sand-slide",
       "title": "Sand Slide",
       "category": "simulation / sandbox",
@@ -11414,7 +11631,7 @@
       "platform": [
         "Web"
       ],
-      "description": "A creative falling-sand sandbox in the browser: place sand, water, fire, plants and more and watch them interact.",
+      "description": "Draw a wall, pour in sand and water, then add a spark. Watch the materials react in your browser or open a shared scene and change it yourself.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/MaxBittker/sandspiel",
       "downloadUrl": "https://github.com/MaxBittker/sandspiel",
@@ -11481,7 +11698,7 @@
         "macOS",
         "Windows"
       ],
-      "description": "The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link",
+      "description": "Draw clues and guess words with friends in a free multiplayer browser game designed with privacy in mind.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/scribble-rs/scribble.rs",
       "downloadUrl": "https://github.com/scribble-rs/scribble.rs/releases/tag/v0.9.14",
@@ -11610,7 +11827,7 @@
       "platform": [
         "Web"
       ],
-      "description": "Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling.",
+      "description": "Build a server network on a budget and route waves of incoming traffic. Add capacity too early and you waste money. Wait too long and requests pile up.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/pshenok/server-survival",
       "downloadUrl": "https://github.com/pshenok/server-survival/releases/tag/v3.0.0",
@@ -11794,6 +12011,22 @@
       "source": "FreeToGame discovery catalogue",
       "sourceUrl": "https://www.freetogame.com/siegelord",
       "downloadUrl": "https://www.freetogame.com/open/siegelord",
+      "license": "Proprietary / free-to-play; publisher terms apply",
+      "verified": false,
+      "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "freetogame-658",
+      "title": "Silver Palace",
+      "category": "RPG",
+      "kind": "game",
+      "platform": [
+        "Windows"
+      ],
+      "description": "A free-to-play open-world detective RPG.",
+      "source": "FreeToGame discovery catalogue",
+      "sourceUrl": "https://www.freetogame.com/silver-palace",
+      "downloadUrl": "https://www.freetogame.com/open/silver-palace",
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
@@ -12146,7 +12379,7 @@
       "platform": [
         "Web"
       ],
-      "description": "A roguelike platformer with destructible environments in 13KB of JavaScript",
+      "description": "A roguelike platformer with destructible terrain packed into 13 KB of JavaScript.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/KilledByAPixel/SpaceHuggers",
       "downloadUrl": "https://github.com/KilledByAPixel/SpaceHuggers/releases/tag/v1.0",
@@ -13112,6 +13345,22 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-swingverse",
+      "title": "swingverse",
+      "category": "action / adventure",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Leap from a Brooklyn rooftop and release the rope on the upswing to reach the next tower. Race through checkpoints across the bridge, or climb walls and ride ferries at dusk. Requires WebGL 2.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/earthtojake/swingverse",
+      "downloadUrl": "https://github.com/earthtojake/swingverse",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-swordbattle-io-v1",
       "title": "Swordbattle.io (v1)",
       "category": "fighting",
@@ -13293,7 +13542,7 @@
     {
       "id": "sorcade-taptaptap",
       "title": "taptaptap",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "action",
       "kind": "game",
       "platform": [
         "Web"
@@ -13431,6 +13680,24 @@
       "sourceUrl": "https://github.com/mprat/Terminus",
       "downloadUrl": "https://github.com/mprat/Terminus",
       "license": "GPL-2.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-tessel",
+      "title": "Tessel",
+      "category": "puzzle",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Android",
+        "iOS"
+      ],
+      "description": "Rotate tiles to match colors along their edges and fill the board. Switch to a Penrose tiling or reverse the rule so that touching colors must differ.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/gvtulder/tessel",
+      "downloadUrl": "https://github.com/gvtulder/tessel/releases",
+      "license": "GPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
     },
@@ -13677,6 +13944,22 @@
       "license": "Proprietary / free-to-play; publisher terms apply",
       "verified": false,
       "status": "external_free_to_play_listing_not_redistribution_permission"
+    },
+    {
+      "id": "sorcade-the-lost-storm",
+      "title": "The Lost Storm",
+      "category": "rpg / action",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Build around a blade, crossbow, staff or heavy weapon across three acts of dark fantasy. The browser beta supports up to four players in co-op. The offline edition is silent and solo only.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/marginsystems/the-lost-storm",
+      "downloadUrl": "https://github.com/marginsystems/the-lost-storm/releases/tag/offline-2026-12-10",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
     },
     {
       "id": "sorcade-the-powder-toy",
@@ -14273,6 +14556,25 @@
       "status": "external_free_to_play_listing_not_redistribution_permission"
     },
     {
+      "id": "sorcade-turbofat",
+      "title": "Turbo Fat",
+      "category": "puzzle",
+      "kind": "game",
+      "platform": [
+        "Web",
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "description": "Line up falling blocks of food to feed hungry monsters. Use a squish move to rescue a bad drop, then keep clearing rows to extend your combo.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/Poobslag/turbofat",
+      "downloadUrl": "https://github.com/Poobslag/turbofat/releases",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-tuxemon",
       "title": "Tuxemon",
       "category": "rpg / fighting",
@@ -14307,10 +14609,10 @@
     {
       "id": "sorcade-type",
       "title": "TYPE 汉字打字",
-      "category": "ألعاب مفتوحة المصدر",
+      "category": "educational",
       "kind": "game",
       "platform": [
-        "متعدد"
+        "Web"
       ],
       "description": "A Chinese-character typing game based on pinyin.",
       "source": "Sorcade open-source game directory",
@@ -14460,12 +14762,13 @@
       "platform": [
         "Android",
         "Linux",
-        "Windows"
+        "Windows",
+        "macOS"
       ],
-      "description": "An open-source turn-based 4X strategy game in the style of classic civilization games, for Android and desktop, actively updated.",
+      "description": "Found a capital, research technologies and balance expansion against happiness. Pursue a cultural, scientific, diplomatic or military victory in this moddable turn-based strategy game.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/yairm210/Unciv",
-      "downloadUrl": "https://github.com/yairm210/Unciv/releases/tag/4.22.17",
+      "downloadUrl": "https://github.com/yairm210/Unciv/releases/tag/5.0.7",
       "license": "MPL-2.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -15729,6 +16032,22 @@
       "status": "external_metadata_license_and_assets_review_required"
     },
     {
+      "id": "sorcade-xoria",
+      "title": "Xoria",
+      "category": "card-board / strategy",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Play tic-tac-toe across nine islands. Each square sends your opponent to the matching island for their next move. Claim three islands in a line to win. Face the computer or share a device with a friend in the early web build.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/omniship-labs/xoria",
+      "downloadUrl": "https://github.com/omniship-labs/xoria",
+      "license": "AGPL-3.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
       "id": "sorcade-xsofy",
       "title": "xsofy",
       "category": "roguelike",
@@ -15747,7 +16066,7 @@
     {
       "id": "sorcade-yarg",
       "title": "YARG",
-      "category": "strategy / rhythm",
+      "category": "rhythm",
       "kind": "game",
       "platform": [
         "Linux",
@@ -15786,10 +16105,10 @@
       "platform": [
         "Web"
       ],
-      "description": "A game where you are a computer's OS and you have to manage processes, memory and I/O events.",
+      "description": "Run a computer by hand. Assign CPU time, free up memory and handle I/O requests before an impatient user hits restart.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/plbrault/youre-the-os",
-      "downloadUrl": "https://github.com/plbrault/youre-the-os/releases/tag/v1.11.2",
+      "downloadUrl": "https://github.com/plbrault/youre-the-os/releases/tag/v1.12.0",
       "license": "GPL-3.0",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
@@ -15998,7 +16317,7 @@
       "platform": [
         "Web"
       ],
-      "description": "💒 HTML5 Canvas Tower Building Game 🏢🏬🏦🏯🏰",
+      "description": "Time each drop to stack floors and see how high you can build your tower in this HTML5 game.",
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/iamkun/tower_game",
       "downloadUrl": "https://github.com/iamkun/tower_game",
@@ -16019,6 +16338,22 @@
       "sourceUrl": "https://github.com/Yueqing-Chen/complexweeper-A-minesweeper-game",
       "downloadUrl": "https://github.com/Yueqing-Chen/complexweeper-A-minesweeper-game/releases/tag/v1.2.0",
       "license": "GPL-3.0",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-shoudeng",
+      "title": "寿灯 · 祠堂十日（Life Lamp）",
+      "category": "puzzle / horror",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Tend four lamps in the Shen family shrine for ten days. Measure the wicks at dawn, solve a new room by day and follow shadows at night.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/Bry-chen-05/shoudeng",
+      "downloadUrl": "https://github.com/Bry-chen-05/shoudeng/releases/tag/v3.0.0",
+      "license": "MIT",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"
     },
@@ -16082,6 +16417,22 @@
       "source": "Sorcade open-source game directory",
       "sourceUrl": "https://github.com/guanyuxin/baogame",
       "downloadUrl": "https://github.com/guanyuxin/baogame",
+      "license": "MIT",
+      "verified": false,
+      "status": "external_metadata_license_and_assets_review_required"
+    },
+    {
+      "id": "sorcade-volt-4wd",
+      "title": "电光四驱 · VOLT 4WD",
+      "category": "racing / action",
+      "kind": "game",
+      "platform": [
+        "Web"
+      ],
+      "description": "Race three laps on nine reversible tracks. Chain drifts to shave time off your result, find shortcuts or chase your own best lap.",
+      "source": "Sorcade open-source game directory",
+      "sourceUrl": "https://github.com/Xzhisan/volt-4wd",
+      "downloadUrl": "https://github.com/Xzhisan/volt-4wd/releases/tag/v1.0.0",
       "license": "MIT",
       "verified": false,
       "status": "external_metadata_license_and_assets_review_required"

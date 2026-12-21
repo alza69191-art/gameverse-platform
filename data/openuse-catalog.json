@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-14T20:51:48.567Z",
+  "generatedAt": "2026-12-21T11:48:49.146Z",
   "source": "OpenUse public catalogue API",
-  "total": 444,
+  "total": 474,
   "items": [
+    {
+      "id": "openuse-firefly-iii",
+      "title": "Firefly III",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Self-hosted personal finance manager for budgets, expenses, goals and reports",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/firefly-iii",
+      "downloadUrl": "https://openuse.app/apps/firefly-iii",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-learnharness",
+      "title": "LearnHarness",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "description": "AI tutor app that plans and teaches lessons from what you already know",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/learnharness",
+      "downloadUrl": "https://openuse.app/apps/learnharness",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
     {
       "id": "openuse-claude-mem",
       "title": "claude-mem",
@@ -16,6 +52,43 @@
       "sourceUrl": "https://docs.claude-mem.ai/installation",
       "downloadUrl": "https://docs.claude-mem.ai/installation",
       "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-ublock-origin",
+      "title": "uBlock Origin",
+      "category": "ext-privacy",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Efficient content blocker for ads, trackers and malicious sites",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://addons.mozilla.org/addon/ublock-origin/",
+      "downloadUrl": "https://addons.mozilla.org/addon/ublock-origin/",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-drawio",
+      "title": "draw.io",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "description": "Free diagramming app for flowcharts, UML and network diagrams",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/drawio",
+      "downloadUrl": "https://openuse.app/apps/drawio",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -40,113 +113,18 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-ublock-origin-lite",
-      "title": "uBlock Origin Lite",
-      "category": "ext-privacy",
+      "id": "openuse-vaultwarden",
+      "title": "Vaultwarden",
+      "category": "security",
       "kind": "app",
       "platform": [
         "Web"
       ],
-      "description": "Manifest V3 content blocker for Chrome, Firefox, Edge and Safari",
+      "description": "Lightweight self-hosted password manager compatible with Bitwarden apps",
       "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
-      "downloadUrl": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-cc-switch",
-      "title": "CC Switch",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Linux",
-        "macOS",
-        "Windows"
-      ],
-      "description": "Manage and switch API providers for AI coding assistants in one click",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/cc-switch",
-      "downloadUrl": "https://openuse.app/apps/cc-switch",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-ppt-master",
-      "title": "PPT Master",
-      "category": "ai-agents",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Agent skill that turns documents or topics into editable PowerPoint decks",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/hugohe3/ppt-master/blob/main/docs/getting-started.md",
-      "downloadUrl": "https://github.com/hugohe3/ppt-master/blob/main/docs/getting-started.md",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-raspberry-pi-imager",
-      "title": "Raspberry Pi Imager",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Official tool to install operating systems on Raspberry Pi",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/raspberry-pi-imager",
-      "downloadUrl": "https://openuse.app/apps/raspberry-pi-imager",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-xpipe",
-      "title": "XPipe",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Connection hub for SSH hosts, containers and clusters with a remote file browser",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/xpipe",
-      "downloadUrl": "https://openuse.app/apps/xpipe",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-openwhispr",
-      "title": "OpenWhispr",
-      "category": "local-ai",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Privacy-first voice dictation with local or cloud models",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/openwhispr",
-      "downloadUrl": "https://openuse.app/apps/openwhispr",
-      "license": "MIT",
+      "sourceUrl": "https://openuse.app/apps/vaultwarden",
+      "downloadUrl": "https://openuse.app/apps/vaultwarden",
+      "license": "AGPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -165,6 +143,118 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/strata",
       "downloadUrl": "https://openuse.app/apps/strata",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-joplin",
+      "title": "Joplin",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "description": "Private note-taking with Markdown and end-to-end encrypted sync",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/joplin",
+      "downloadUrl": "https://openuse.app/apps/joplin",
+      "license": "AGPL-3.0-or-later",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-handbrake",
+      "title": "HandBrake",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Convert videos from nearly any format to modern codecs",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/handbrake",
+      "downloadUrl": "https://openuse.app/apps/handbrake",
+      "license": "GPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-dbeaver",
+      "title": "DBeaver",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Free universal database tool for almost every SQL database",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/dbeaver",
+      "downloadUrl": "https://openuse.app/apps/dbeaver",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-audiobookshelf",
+      "title": "Audiobookshelf",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Stream your audiobooks and podcasts from your own server to browsers and phones",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/audiobookshelf",
+      "downloadUrl": "https://openuse.app/apps/audiobookshelf",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-effectcraft",
+      "title": "EffectCraft",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Motion graphics and visual effects compositor",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/effectcraft",
+      "downloadUrl": "https://openuse.app/apps/effectcraft",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-stats",
+      "title": "Stats",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "System monitor for the macOS menu bar",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/stats",
+      "downloadUrl": "https://openuse.app/apps/stats",
       "license": "MIT",
       "licenseUrl": null,
       "verified": false,
@@ -190,91 +280,274 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-lightpanda",
-      "title": "Lightpanda",
-      "category": "ai-mcp",
+      "id": "openuse-ppt-master",
+      "title": "PPT Master",
+      "category": "ai-agents",
       "kind": "app",
       "platform": [
-        "Web"
+        "Windows",
+        "macOS",
+        "Linux"
       ],
-      "description": "Lightweight headless browser for AI agents, scraping and automation, with MCP",
+      "description": "Agent skill that turns documents or topics into editable PowerPoint decks",
       "source": "OpenUse catalog",
-      "sourceUrl": "https://lightpanda.io/docs",
-      "downloadUrl": "https://lightpanda.io/docs",
+      "sourceUrl": "https://github.com/hugohe3/ppt-master/blob/main/docs/getting-started.md",
+      "downloadUrl": "https://github.com/hugohe3/ppt-master/blob/main/docs/getting-started.md",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-opencode",
+      "title": "OpenCode",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source AI coding agent for the terminal and desktop",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/opencode",
+      "downloadUrl": "https://openuse.app/apps/opencode",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-puremac",
+      "title": "PureMac",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Free, open-source Mac cleaner with zero telemetry",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/puremac",
+      "downloadUrl": "https://openuse.app/apps/puremac",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-cherry-studio",
+      "title": "Cherry Studio",
+      "category": "local-ai",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Desktop AI workspace for many models, assistants and tools",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/cherry-studio",
+      "downloadUrl": "https://openuse.app/apps/cherry-studio",
       "license": "AGPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-sculta",
-      "title": "Sculta",
-      "category": "ai-mcp",
+      "id": "openuse-designcraft",
+      "title": "DesignCraft",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Desktop publishing and page layout studio",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/designcraft",
+      "downloadUrl": "https://openuse.app/apps/designcraft",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-unciv",
+      "title": "Unciv",
+      "category": "game-strategy",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "description": "Open-source turn-based 4X strategy remake of Civilization V",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/unciv",
+      "downloadUrl": "https://openuse.app/apps/unciv",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-home-assistant",
+      "title": "Home Assistant",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Open source home automation that puts local control and privacy first",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/home-assistant",
+      "downloadUrl": "https://openuse.app/apps/home-assistant",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-dockdoor",
+      "title": "DockDoor",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Live window previews and Alt+Tab switching for the macOS Dock",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/dockdoor",
+      "downloadUrl": "https://openuse.app/apps/dockdoor",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-openttd",
+      "title": "OpenTTD",
+      "category": "game-simulation",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source transport simulation: build road, rail, air and sea networks",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/openttd",
+      "downloadUrl": "https://openuse.app/apps/openttd",
+      "license": "GPL-2.0-only",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-stylus",
+      "title": "Stylus",
+      "category": "ext-productivity",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Restyle websites with CSS themes, with no analytics or tracking",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne",
+      "downloadUrl": "https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-cc-switch",
+      "title": "CC Switch",
+      "category": "dev-tools",
       "kind": "app",
       "platform": [
         "Linux",
         "macOS",
         "Windows"
       ],
-      "description": "Tiny headless 3D modeling engine and MCP server for AI agents",
+      "description": "Manage and switch API providers for AI coding assistants in one click",
       "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/wrong-nebula/sculta/blob/main/docs/agent-setup.md",
-      "downloadUrl": "https://github.com/wrong-nebula/sculta/blob/main/docs/agent-setup.md",
-      "license": "GPL-3.0",
+      "sourceUrl": "https://openuse.app/apps/cc-switch",
+      "downloadUrl": "https://openuse.app/apps/cc-switch",
+      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-n8n",
-      "title": "n8n",
-      "category": "productivity",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Visual workflow automation with code steps and AI agents, runs on your own server",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/n8n",
-      "downloadUrl": "https://openuse.app/apps/n8n",
-      "license": "Sustainable Use License",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-notegen",
-      "title": "NoteGen",
-      "category": "productivity",
+      "id": "openuse-zen-browser",
+      "title": "Zen Browser",
+      "category": "browsers",
       "kind": "app",
       "platform": [
         "Windows",
         "macOS",
-        "Linux",
-        "Android"
+        "Linux"
       ],
-      "description": "Local-first Markdown notes app that uses AI to organize your records",
+      "description": "Calm, Firefox-based browser with vertical tabs and workspaces",
       "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/notegen",
-      "downloadUrl": "https://openuse.app/apps/notegen",
-      "license": "GPL-3.0",
+      "sourceUrl": "https://openuse.app/apps/zen-browser",
+      "downloadUrl": "https://openuse.app/apps/zen-browser",
+      "license": "MPL-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-firefly-iii",
-      "title": "Firefly III",
-      "category": "office",
+      "id": "openuse-linearmouse",
+      "title": "LinearMouse",
+      "category": "system",
       "kind": "app",
       "platform": [
-        "Web"
+        "macOS"
       ],
-      "description": "Self-hosted personal finance manager for budgets, expenses, goals and reports",
+      "description": "Customize mouse and trackpad behavior on the Mac",
       "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/firefly-iii",
-      "downloadUrl": "https://openuse.app/apps/firefly-iii",
-      "license": "AGPL-3.0",
+      "sourceUrl": "https://openuse.app/apps/linearmouse",
+      "downloadUrl": "https://openuse.app/apps/linearmouse",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-winrust",
+      "title": "WinRust",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Windows"
+      ],
+      "description": "Native Windows taskbar, file manager, search and task manager rebuilt in Rust",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/winrust",
+      "downloadUrl": "https://openuse.app/apps/winrust",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-ollama",
+      "title": "Ollama",
+      "category": "local-ai",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Run large language models locally with one command",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/ollama",
+      "downloadUrl": "https://openuse.app/apps/ollama",
+      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -299,6 +572,399 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-dearrow",
+      "title": "DeArrow",
+      "category": "ext-media",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Crowdsourced titles and thumbnails for YouTube that are more accurate",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj",
+      "downloadUrl": "https://chromewebstore.google.com/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-signal",
+      "title": "Signal",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "description": "Private messenger with end-to-end encrypted chats, voice and video calls",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/signal",
+      "downloadUrl": "https://openuse.app/apps/signal",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-singlefile",
+      "title": "SingleFile",
+      "category": "ext-reading",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Saves a complete web page as one self-contained HTML file",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle",
+      "downloadUrl": "https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-space-station-14",
+      "title": "Space Station 14",
+      "category": "game-simulation",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "A multiplayer sandbox where you run a space station and its chaos",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/space-station-14",
+      "downloadUrl": "https://openuse.app/apps/space-station-14",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-tabler-icons",
+      "title": "Tabler Icons",
+      "category": "asset-icons",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Over 5,000 free stroke-based SVG icons on a 24px grid",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/tabler-icons",
+      "downloadUrl": "https://openuse.app/apps/tabler-icons",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-modrinth-app",
+      "title": "Modrinth App",
+      "category": "gaming",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Minecraft launcher for installing mods and modpacks from Modrinth",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/modrinth-app",
+      "downloadUrl": "https://openuse.app/apps/modrinth-app",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-super-productivity",
+      "title": "Super Productivity",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "description": "Track time, manage tasks, and plan your day with local-first privacy",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/super-productivity",
+      "downloadUrl": "https://openuse.app/apps/super-productivity",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-open-webui",
+      "title": "Open WebUI",
+      "category": "local-ai",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Self-hosted web interface for chatting with local and cloud AI models",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/open-webui",
+      "downloadUrl": "https://openuse.app/apps/open-webui",
+      "license": "Open WebUI License",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-nanazip",
+      "title": "NanaZip",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Windows"
+      ],
+      "description": "7-Zip, rebuilt for the modern Windows 11 experience",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/nanazip",
+      "downloadUrl": "https://openuse.app/apps/nanazip",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-ublock-origin-lite",
+      "title": "uBlock Origin Lite",
+      "category": "ext-privacy",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Manifest V3 content blocker for Chrome, Firefox, Edge and Safari",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+      "downloadUrl": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-imageglass",
+      "title": "ImageGlass",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows"
+      ],
+      "description": "Fast, modern image viewer for 90+ formats",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/imageglass",
+      "downloadUrl": "https://openuse.app/apps/imageglass",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-floccus",
+      "title": "floccus",
+      "category": "ext-productivity",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Sync browser bookmarks privately across browsers and devices",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/fnaicdffflnofjppbagibeoednhnbjhg",
+      "downloadUrl": "https://chromewebstore.google.com/detail/fnaicdffflnofjppbagibeoednhnbjhg",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-immich",
+      "title": "Immich",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Self-hosted photo and video library with phone backup, face search and sharing",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/immich",
+      "downloadUrl": "https://openuse.app/apps/immich",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-context7",
+      "title": "Context7",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Brings current, version-specific library docs into AI coding agents",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/upstash/context7#installation",
+      "downloadUrl": "https://github.com/upstash/context7#installation",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-weasel",
+      "title": "Weasel",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Windows"
+      ],
+      "description": "Rime-based Chinese input method for Windows, fully customizable",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/weasel",
+      "downloadUrl": "https://openuse.app/apps/weasel",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-lightpanda",
+      "title": "Lightpanda",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Lightweight headless browser for AI agents, scraping and automation, with MCP",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://lightpanda.io/docs",
+      "downloadUrl": "https://lightpanda.io/docs",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-n8n",
+      "title": "n8n",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Visual workflow automation with code steps and AI agents, runs on your own server",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/n8n",
+      "downloadUrl": "https://openuse.app/apps/n8n",
+      "license": "Sustainable Use License",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-brave",
+      "title": "Brave",
+      "category": "browsers",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "description": "Fast, private browser with a built-in ad and tracker blocker",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/brave",
+      "downloadUrl": "https://openuse.app/apps/brave",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-read-frog",
+      "title": "Read Frog",
+      "category": "ext-reading",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Open-source AI translation and language-learning extension for web pages",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/read-frog-open-source-ai/modkelfkcfjpgbfmnbnllalkiogfofhb",
+      "downloadUrl": "https://chromewebstore.google.com/detail/read-frog-open-source-ai/modkelfkcfjpgbfmnbnllalkiogfofhb",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-mcp-reference-servers",
+      "title": "MCP Reference Servers",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Reference MCP servers for files, Git, memory, fetch and more",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/modelcontextprotocol/servers#getting-started",
+      "downloadUrl": "https://github.com/modelcontextprotocol/servers#getting-started",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-calibre",
+      "title": "calibre",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "All-in-one e-book manager, converter and reader",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/calibre",
+      "downloadUrl": "https://openuse.app/apps/calibre",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-mcp-toolbox",
+      "title": "MCP Toolbox for Databases",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Open source MCP server that connects AI agents to many databases",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/googleapis/mcp-toolbox#quick-start-prebuilt-tools",
+      "downloadUrl": "https://github.com/googleapis/mcp-toolbox#quick-start-prebuilt-tools",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-stirling-pdf",
       "title": "Stirling PDF",
       "category": "office",
@@ -314,6 +980,925 @@
       "sourceUrl": "https://openuse.app/apps/stirling-pdf",
       "downloadUrl": "https://openuse.app/apps/stirling-pdf",
       "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-dusklight",
+      "title": "Dusklight",
+      "category": "game-action",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "description": "Unofficial reimplementation of Twilight Princess for PC and mobile",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/dusklight",
+      "downloadUrl": "https://openuse.app/apps/dusklight",
+      "license": "CC0-1.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-playwright-mcp",
+      "title": "Playwright MCP",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Lets AI agents interact with web pages through accessibility snapshots",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/microsoft/playwright-mcp#getting-started",
+      "downloadUrl": "https://github.com/microsoft/playwright-mcp#getting-started",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-gitea",
+      "title": "Gitea",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Self-hosted Git service for code, issues, reviews, packages and CI/CD",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/gitea",
+      "downloadUrl": "https://openuse.app/apps/gitea",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-mpc-hc",
+      "title": "MPC-HC",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Windows"
+      ],
+      "description": "Classic lightweight media player for Windows",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/mpc-hc",
+      "downloadUrl": "https://openuse.app/apps/mpc-hc",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-hidden-bar",
+      "title": "Hidden Bar",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Hide menu bar icons on your Mac to keep it tidy",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/hidden-bar",
+      "downloadUrl": "https://openuse.app/apps/hidden-bar",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-bitwarden",
+      "title": "Bitwarden",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "description": "Open-source password manager that syncs across all your devices",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/bitwarden",
+      "downloadUrl": "https://openuse.app/apps/bitwarden",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-figma-context-mcp",
+      "title": "Framelink MCP for Figma",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "MCP server that gives AI coding agents layout and style data from Figma files",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://www.framelink.ai/docs/quickstart",
+      "downloadUrl": "https://www.framelink.ai/docs/quickstart",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-goose",
+      "title": "goose",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source AI agent for desktop and terminal that works with any LLM and MCP",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/goose",
+      "downloadUrl": "https://openuse.app/apps/goose",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-chrome-devtools-mcp",
+      "title": "Chrome DevTools MCP",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Lets coding agents inspect and control a live Chrome browser",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp#getting-started",
+      "downloadUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp#getting-started",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-genoffice",
+      "title": "GenOffice",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source office suite with an AI agent that edits real Office files",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/genoffice",
+      "downloadUrl": "https://openuse.app/apps/genoffice",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-github-mcp-server",
+      "title": "GitHub MCP Server",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "GitHub's official MCP server for repos, issues, pull requests and Actions",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md",
+      "downloadUrl": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-floorp",
+      "title": "Floorp",
+      "category": "browsers",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Highly customizable Firefox-based browser",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/floorp",
+      "downloadUrl": "https://openuse.app/apps/floorp",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-noto-sans",
+      "title": "Noto Sans",
+      "category": "asset-fonts",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Google's humanist sans for Latin, Greek and Cyrillic, the core of the Noto family",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/noto-sans",
+      "downloadUrl": "https://openuse.app/apps/noto-sans",
+      "license": "OFL-1.1",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-cryptomator",
+      "title": "Cryptomator",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "description": "Encrypt your files before they reach the cloud",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/cryptomator",
+      "downloadUrl": "https://openuse.app/apps/cryptomator",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-github-desktop",
+      "title": "GitHub Desktop",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS"
+      ],
+      "description": "Use Git and GitHub without the command line",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/github-desktop",
+      "downloadUrl": "https://openuse.app/apps/github-desktop",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-anytype",
+      "title": "Anytype",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "description": "Build a local-first personal knowledge base with end-to-end encryption",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/anytype",
+      "downloadUrl": "https://openuse.app/apps/anytype",
+      "license": "ASAL-1.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-cadcraft",
+      "title": "CADCraft",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "2D and 3D CAD with the command-line workflow you know",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/cadcraft",
+      "downloadUrl": "https://openuse.app/apps/cadcraft",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-xpipe",
+      "title": "XPipe",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Connection hub for SSH hosts, containers and clusters with a remote file browser",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/xpipe",
+      "downloadUrl": "https://openuse.app/apps/xpipe",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-paperless-ngx",
+      "title": "Paperless-ngx",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Turn scanned paper documents into a searchable archive on your own server",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/paperless-ngx",
+      "downloadUrl": "https://openuse.app/apps/paperless-ngx",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-lucide",
+      "title": "Lucide",
+      "category": "asset-icons",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Community-maintained fork of Feather with 1,500+ consistent stroke icons",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/lucide",
+      "downloadUrl": "https://openuse.app/apps/lucide",
+      "license": "ISC",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-shattered-pixel-dungeon",
+      "title": "Shattered Pixel Dungeon",
+      "category": "game-rpg",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "description": "Pixel-art roguelike dungeon crawler with random levels and hundreds of items",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/shattered-pixel-dungeon",
+      "downloadUrl": "https://openuse.app/apps/shattered-pixel-dungeon",
+      "license": "GPL-3.0-or-later",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-portainer",
+      "title": "Portainer",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Web interface for managing Docker, Swarm, Podman and Kubernetes containers at home",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/portainer",
+      "downloadUrl": "https://openuse.app/apps/portainer",
+      "license": "Zlib",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-dbx",
+      "title": "dbx",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Lightweight database client for 100+ databases in a 25 MB app",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/dbx",
+      "downloadUrl": "https://openuse.app/apps/dbx",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-teams-for-linux",
+      "title": "Teams for Linux",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Unofficial Microsoft Teams client for Linux, with tray and notifications",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/teams-for-linux",
+      "downloadUrl": "https://openuse.app/apps/teams-for-linux",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-zed",
+      "title": "Zed",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "High-performance code editor built in Rust, with built-in collaboration",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/zed",
+      "downloadUrl": "https://openuse.app/apps/zed",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-vectorcraft",
+      "title": "VectorCraft",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source vector illustration app built in Rust",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/vectorcraft",
+      "downloadUrl": "https://openuse.app/apps/vectorcraft",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-ghostery",
+      "title": "Ghostery",
+      "category": "ext-privacy",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Tracker and ad blocker that also removes intrusive cookie pop-ups",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://chromewebstore.google.com/detail/mlomiejdfkolichcflejclcbmpeaniij",
+      "downloadUrl": "https://chromewebstore.google.com/detail/mlomiejdfkolichcflejclcbmpeaniij",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-easydict",
+      "title": "Easydict",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Elegant dictionary and translation app for macOS",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/easydict",
+      "downloadUrl": "https://openuse.app/apps/easydict",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-croc",
+      "title": "croc",
+      "category": "file-transfer",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Send files between any two computers securely from the command line",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/croc",
+      "downloadUrl": "https://openuse.app/apps/croc",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-figcraft",
+      "title": "FigCraft",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source interface design and prototyping tool",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/figcraft",
+      "downloadUrl": "https://openuse.app/apps/figcraft",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-bookstack",
+      "title": "BookStack",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Simple self-hosted wiki for organising documentation and team knowledge",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/bookstack",
+      "downloadUrl": "https://openuse.app/apps/bookstack",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-fluidvoice",
+      "title": "FluidVoice",
+      "category": "local-ai",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Fast on-device dictation app for macOS",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/fluidvoice",
+      "downloadUrl": "https://openuse.app/apps/fluidvoice",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-supabase-mcp",
+      "title": "Supabase MCP Server",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "MCP server that lets AI assistants work with your Supabase projects and data",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://supabase.com/docs/guides/getting-started/mcp",
+      "downloadUrl": "https://supabase.com/docs/guides/getting-started/mcp",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-electerm",
+      "title": "Electerm",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Open-source terminal for SSH, SFTP, RDP and VNC with bookmarks and a file manager",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/electerm",
+      "downloadUrl": "https://openuse.app/apps/electerm",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-rectangle",
+      "title": "Rectangle",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Snap and resize windows on macOS with keyboard shortcuts",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/rectangle",
+      "downloadUrl": "https://openuse.app/apps/rectangle",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-firefox",
+      "title": "Firefox",
+      "category": "browsers",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "description": "Fast, private browser from the non-profit Mozilla",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/firefox",
+      "downloadUrl": "https://openuse.app/apps/firefox",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-myip",
+      "title": "MyIP",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Self-hosted IP toolbox: IP lookup, leak tests, speed test, DNS and Whois",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/myip",
+      "downloadUrl": "https://openuse.app/apps/myip",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-kdenlive",
+      "title": "Kdenlive",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Free, open-source multi-track video editor",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/kdenlive",
+      "downloadUrl": "https://openuse.app/apps/kdenlive",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-spec-kit",
+      "title": "Spec Kit",
+      "category": "ai-agents",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Toolkit for spec-driven development, bug fixing and idea assessment with agents",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.github.io/spec-kit/installation.html",
+      "downloadUrl": "https://github.github.io/spec-kit/installation.html",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-kicad",
+      "title": "KiCad",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Professional open-source electronics design suite for schematics and PCBs",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/kicad",
+      "downloadUrl": "https://openuse.app/apps/kicad",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-osu",
+      "title": "osu!",
+      "category": "game-platformer",
+      "kind": "game",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "description": "Free rhythm game: click circles to the beat in four modes, solo or online",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/osu",
+      "downloadUrl": "https://openuse.app/apps/osu",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-plane",
+      "title": "Plane",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Web"
+      ],
+      "description": "Track issues, cycles and roadmaps for your team, with the data on your servers",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/plane",
+      "downloadUrl": "https://openuse.app/apps/plane",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-thaw",
+      "title": "Thaw",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Open-source menu bar manager for macOS",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/thaw",
+      "downloadUrl": "https://openuse.app/apps/thaw",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-clash-verge-rev",
+      "title": "Clash Verge Rev",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Modern desktop proxy client with an intuitive graphical interface",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/clash-verge-rev",
+      "downloadUrl": "https://openuse.app/apps/clash-verge-rev",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-kiri",
+      "title": "Kiri",
+      "category": "dev-tools",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "description": "Lightweight Docker Desktop alternative: fast container runtime in Rust",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/kiri",
+      "downloadUrl": "https://openuse.app/apps/kiri",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-orcaslicer",
+      "title": "OrcaSlicer",
+      "category": "graphics",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Feature-rich 3D printing slicer for Bambu, Prusa, Voron, Creality and more",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/orcaslicer",
+      "downloadUrl": "https://openuse.app/apps/orcaslicer",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-raspberry-pi-imager",
+      "title": "Raspberry Pi Imager",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Official tool to install operating systems on Raspberry Pi",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/raspberry-pi-imager",
+      "downloadUrl": "https://openuse.app/apps/raspberry-pi-imager",
+      "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-openwhispr",
+      "title": "OpenWhispr",
+      "category": "local-ai",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Privacy-first voice dictation with local or cloud models",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/openwhispr",
+      "downloadUrl": "https://openuse.app/apps/openwhispr",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-sculta",
+      "title": "Sculta",
+      "category": "ai-mcp",
+      "kind": "app",
+      "platform": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "description": "Tiny headless 3D modeling engine and MCP server for AI agents",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://github.com/wrong-nebula/sculta/blob/main/docs/agent-setup.md",
+      "downloadUrl": "https://github.com/wrong-nebula/sculta/blob/main/docs/agent-setup.md",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-notegen",
+      "title": "NoteGen",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "description": "Local-first Markdown notes app that uses AI to organize your records",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/notegen",
+      "downloadUrl": "https://openuse.app/apps/notegen",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -374,42 +1959,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-dearrow",
-      "title": "DeArrow",
-      "category": "ext-media",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Crowdsourced titles and thumbnails for YouTube that are more accurate",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj",
-      "downloadUrl": "https://chromewebstore.google.com/detail/dearrow-better-titles-and/enamippconapkdmgfgjchkhakpfinmaj",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-unciv",
-      "title": "Unciv",
-      "category": "game-strategy",
-      "kind": "game",
-      "platform": [
-        "Windows",
-        "Linux",
-        "Android"
-      ],
-      "description": "Open-source turn-based 4X strategy remake of Civilization V",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/unciv",
-      "downloadUrl": "https://openuse.app/apps/unciv",
-      "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-betterttv",
       "title": "BetterTTV",
       "category": "ext-media",
@@ -421,42 +1970,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://addons.mozilla.org/addon/betterttv/",
       "downloadUrl": "https://addons.mozilla.org/addon/betterttv/",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-genoffice",
-      "title": "GenOffice",
-      "category": "office",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source office suite with an AI agent that edits real Office files",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/genoffice",
-      "downloadUrl": "https://openuse.app/apps/genoffice",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-stats",
-      "title": "Stats",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "System monitor for the macOS menu bar",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/stats",
-      "downloadUrl": "https://openuse.app/apps/stats",
       "license": "MIT",
       "licenseUrl": null,
       "verified": false,
@@ -499,57 +2012,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-audiobookshelf",
-      "title": "Audiobookshelf",
-      "category": "media",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Stream your audiobooks and podcasts from your own server to browsers and phones",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/audiobookshelf",
-      "downloadUrl": "https://openuse.app/apps/audiobookshelf",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-tabler-icons",
-      "title": "Tabler Icons",
-      "category": "asset-icons",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Over 5,000 free stroke-based SVG icons on a 24px grid",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/tabler-icons",
-      "downloadUrl": "https://openuse.app/apps/tabler-icons",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-read-frog",
-      "title": "Read Frog",
-      "category": "ext-reading",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Open-source AI translation and language-learning extension for web pages",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/read-frog-open-source-ai/modkelfkcfjpgbfmnbnllalkiogfofhb",
-      "downloadUrl": "https://chromewebstore.google.com/detail/read-frog-open-source-ai/modkelfkcfjpgbfmnbnllalkiogfofhb",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-allo",
       "title": "Allo",
       "category": "asset-fonts",
@@ -562,25 +2024,6 @@
       "sourceUrl": "https://openuse.app/apps/allo",
       "downloadUrl": "https://openuse.app/apps/allo",
       "license": "OFL-1.1",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-dbx",
-      "title": "dbx",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Lightweight database client for 100+ databases in a 25 MB app",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/dbx",
-      "downloadUrl": "https://openuse.app/apps/dbx",
-      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -683,23 +2126,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-lucide",
-      "title": "Lucide",
-      "category": "asset-icons",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Community-maintained fork of Feather with 1,500+ consistent stroke icons",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/lucide",
-      "downloadUrl": "https://openuse.app/apps/lucide",
-      "license": "ISC",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-ponytail",
       "title": "Ponytail",
       "category": "ai-coding",
@@ -717,23 +2143,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-thaw",
-      "title": "Thaw",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Open-source menu bar manager for macOS",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/thaw",
-      "downloadUrl": "https://openuse.app/apps/thaw",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-superpowers",
       "title": "Superpowers",
       "category": "ai-coding",
@@ -746,42 +2155,6 @@
       "sourceUrl": "https://github.com/obra/superpowers#installation",
       "downloadUrl": "https://github.com/obra/superpowers#installation",
       "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-singlefile",
-      "title": "SingleFile",
-      "category": "ext-reading",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Saves a complete web page as one self-contained HTML file",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle",
-      "downloadUrl": "https://chromewebstore.google.com/detail/singlefile/mpiodijhokgodhhofbcjdecpffjipkle",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-modrinth-app",
-      "title": "Modrinth App",
-      "category": "gaming",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Minecraft launcher for installing mods and modpacks from Modrinth",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/modrinth-app",
-      "downloadUrl": "https://openuse.app/apps/modrinth-app",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -825,65 +2198,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-bitwarden",
-      "title": "Bitwarden",
-      "category": "security",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS",
-        "Web"
-      ],
-      "description": "Open-source password manager that syncs across all your devices",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/bitwarden",
-      "downloadUrl": "https://openuse.app/apps/bitwarden",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-electerm",
-      "title": "Electerm",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source terminal for SSH, SFTP, RDP and VNC with bookmarks and a file manager",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/electerm",
-      "downloadUrl": "https://openuse.app/apps/electerm",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-github-desktop",
-      "title": "GitHub Desktop",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS"
-      ],
-      "description": "Use Git and GitHub without the command line",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/github-desktop",
-      "downloadUrl": "https://openuse.app/apps/github-desktop",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-ab-download-manager",
       "title": "AB Download Manager",
       "category": "downloader",
@@ -899,6 +2213,25 @@
       "sourceUrl": "https://openuse.app/apps/ab-download-manager",
       "downloadUrl": "https://openuse.app/apps/ab-download-manager",
       "license": "Apache-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-telegram-desktop",
+      "title": "Telegram Desktop",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "description": "Official open-source desktop app for Telegram",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/telegram-desktop",
+      "downloadUrl": "https://openuse.app/apps/telegram-desktop",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -925,23 +2258,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-mcp-reference-servers",
-      "title": "MCP Reference Servers",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Reference MCP servers for files, Git, memory, fetch and more",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/modelcontextprotocol/servers#getting-started",
-      "downloadUrl": "https://github.com/modelcontextprotocol/servers#getting-started",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-quiver-launcher",
       "title": "Quiver Launcher",
       "category": "gaming",
@@ -957,40 +2273,6 @@
       "sourceUrl": "https://openuse.app/apps/quiver-launcher",
       "downloadUrl": "https://openuse.app/apps/quiver-launcher",
       "license": "BUSL-1.1",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-mcp-toolbox",
-      "title": "MCP Toolbox for Databases",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Open source MCP server that connects AI agents to many databases",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/googleapis/mcp-toolbox#quick-start-prebuilt-tools",
-      "downloadUrl": "https://github.com/googleapis/mcp-toolbox#quick-start-prebuilt-tools",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-paperless-ngx",
-      "title": "Paperless-ngx",
-      "category": "office",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Turn scanned paper documents into a searchable archive on your own server",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/paperless-ngx",
-      "downloadUrl": "https://openuse.app/apps/paperless-ngx",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -1049,44 +2331,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-signal",
-      "title": "Signal",
-      "category": "communication",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS"
-      ],
-      "description": "Private messenger with end-to-end encrypted chats, voice and video calls",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/signal",
-      "downloadUrl": "https://openuse.app/apps/signal",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-playwright-mcp",
-      "title": "Playwright MCP",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Lets AI agents interact with web pages through accessibility snapshots",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/microsoft/playwright-mcp#getting-started",
-      "downloadUrl": "https://github.com/microsoft/playwright-mcp#getting-started",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-photocraft",
       "title": "PhotoCraft",
       "category": "graphics",
@@ -1100,23 +2344,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/photocraft",
       "downloadUrl": "https://openuse.app/apps/photocraft",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-home-assistant",
-      "title": "Home Assistant",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Open source home automation that puts local control and privacy first",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/home-assistant",
-      "downloadUrl": "https://openuse.app/apps/home-assistant",
       "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
@@ -1160,42 +2387,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-goose",
-      "title": "goose",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source AI agent for desktop and terminal that works with any LLM and MCP",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/goose",
-      "downloadUrl": "https://openuse.app/apps/goose",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-ghostery",
-      "title": "Ghostery",
-      "category": "ext-privacy",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Tracker and ad blocker that also removes intrusive cookie pop-ups",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/mlomiejdfkolichcflejclcbmpeaniij",
-      "downloadUrl": "https://chromewebstore.google.com/detail/mlomiejdfkolichcflejclcbmpeaniij",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-prusaslicer",
       "title": "PrusaSlicer",
       "category": "graphics",
@@ -1210,23 +2401,6 @@
       "sourceUrl": "https://openuse.app/apps/prusaslicer",
       "downloadUrl": "https://openuse.app/apps/prusaslicer",
       "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-context7",
-      "title": "Context7",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Brings current, version-specific library docs into AI coding agents",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/upstash/context7#installation",
-      "downloadUrl": "https://github.com/upstash/context7#installation",
-      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -1260,44 +2434,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/nextcloud",
       "downloadUrl": "https://openuse.app/apps/nextcloud",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-zen-browser",
-      "title": "Zen Browser",
-      "category": "browsers",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Calm, Firefox-based browser with vertical tabs and workspaces",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/zen-browser",
-      "downloadUrl": "https://openuse.app/apps/zen-browser",
-      "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-cherry-studio",
-      "title": "Cherry Studio",
-      "category": "local-ai",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Desktop AI workspace for many models, assistants and tools",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/cherry-studio",
-      "downloadUrl": "https://openuse.app/apps/cherry-studio",
       "license": "AGPL-3.0",
       "licenseUrl": null,
       "verified": false,
@@ -1342,40 +2478,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-spec-kit",
-      "title": "Spec Kit",
-      "category": "ai-agents",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Toolkit for spec-driven development, bug fixing and idea assessment with agents",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.github.io/spec-kit/installation.html",
-      "downloadUrl": "https://github.github.io/spec-kit/installation.html",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-portainer",
-      "title": "Portainer",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Web interface for managing Docker, Swarm, Podman and Kubernetes containers at home",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/portainer",
-      "downloadUrl": "https://openuse.app/apps/portainer",
-      "license": "Zlib",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-coteditor",
       "title": "CotEditor",
       "category": "office",
@@ -1388,25 +2490,6 @@
       "sourceUrl": "https://openuse.app/apps/coteditor",
       "downloadUrl": "https://openuse.app/apps/coteditor",
       "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-opencode",
-      "title": "OpenCode",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source AI coding agent for the terminal and desktop",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/opencode",
-      "downloadUrl": "https://openuse.app/apps/opencode",
-      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -1465,42 +2548,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-zed",
-      "title": "Zed",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "High-performance code editor built in Rust, with built-in collaboration",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/zed",
-      "downloadUrl": "https://openuse.app/apps/zed",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-chrome-devtools-mcp",
-      "title": "Chrome DevTools MCP",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Lets coding agents inspect and control a live Chrome browser",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp#getting-started",
-      "downloadUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp#getting-started",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-wordcraft",
       "title": "WordCraft",
       "category": "office",
@@ -1540,27 +2587,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-firefox",
-      "title": "Firefox",
-      "category": "browsers",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS"
-      ],
-      "description": "Fast, private browser from the non-profit Mozilla",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/firefox",
-      "downloadUrl": "https://openuse.app/apps/firefox",
-      "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-gdevelop",
       "title": "GDevelop",
       "category": "dev-tools",
@@ -1575,23 +2601,6 @@
       "sourceUrl": "https://openuse.app/apps/gdevelop",
       "downloadUrl": "https://openuse.app/apps/gdevelop",
       "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-fluidvoice",
-      "title": "FluidVoice",
-      "category": "local-ai",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Fast on-device dictation app for macOS",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/fluidvoice",
-      "downloadUrl": "https://openuse.app/apps/fluidvoice",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -1612,61 +2621,6 @@
       "sourceUrl": "https://openuse.app/apps/thunderbird",
       "downloadUrl": "https://openuse.app/apps/thunderbird",
       "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-floorp",
-      "title": "Floorp",
-      "category": "browsers",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Highly customizable Firefox-based browser",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/floorp",
-      "downloadUrl": "https://openuse.app/apps/floorp",
-      "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-telegram-desktop",
-      "title": "Telegram Desktop",
-      "category": "communication",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Official open-source desktop app for Telegram",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/telegram-desktop",
-      "downloadUrl": "https://openuse.app/apps/telegram-desktop",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-mpc-hc",
-      "title": "MPC-HC",
-      "category": "media",
-      "kind": "app",
-      "platform": [
-        "Windows"
-      ],
-      "description": "Classic lightweight media player for Windows",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/mpc-hc",
-      "downloadUrl": "https://openuse.app/apps/mpc-hc",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -1780,23 +2734,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-bookstack",
-      "title": "BookStack",
-      "category": "office",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Simple self-hosted wiki for organising documentation and team knowledge",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/bookstack",
-      "downloadUrl": "https://openuse.app/apps/bookstack",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-rustdesk",
       "title": "RustDesk",
       "category": "system",
@@ -1837,27 +2774,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-brave",
-      "title": "Brave",
-      "category": "browsers",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS"
-      ],
-      "description": "Fast, private browser with a built-in ad and tracker blocker",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/brave",
-      "downloadUrl": "https://openuse.app/apps/brave",
-      "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-bambu-studio",
       "title": "Bambu Studio",
       "category": "graphics",
@@ -1877,40 +2793,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-easydict",
-      "title": "Easydict",
-      "category": "office",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Elegant dictionary and translation app for macOS",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/easydict",
-      "downloadUrl": "https://openuse.app/apps/easydict",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-open-webui",
-      "title": "Open WebUI",
-      "category": "local-ai",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Self-hosted web interface for chatting with local and cloud AI models",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/open-webui",
-      "downloadUrl": "https://openuse.app/apps/open-webui",
-      "license": "Open WebUI License",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-noscript",
       "title": "NoScript",
       "category": "ext-privacy",
@@ -1923,44 +2805,6 @@
       "sourceUrl": "https://chromewebstore.google.com/detail/doojmbjmlfjjnbmnoijecmcbfeoakpjm",
       "downloadUrl": "https://chromewebstore.google.com/detail/doojmbjmlfjjnbmnoijecmcbfeoakpjm",
       "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-croc",
-      "title": "croc",
-      "category": "file-transfer",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Send files between any two computers securely from the command line",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/croc",
-      "downloadUrl": "https://openuse.app/apps/croc",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-kiri",
-      "title": "Kiri",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "macOS",
-        "Windows",
-        "Linux"
-      ],
-      "description": "Lightweight Docker Desktop alternative: fast container runtime in Rust",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/kiri",
-      "downloadUrl": "https://openuse.app/apps/kiri",
-      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -1997,25 +2841,6 @@
       "sourceUrl": "https://openuse.app/apps/handy",
       "downloadUrl": "https://openuse.app/apps/handy",
       "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-vectorcraft",
-      "title": "VectorCraft",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source vector illustration app built in Rust",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/vectorcraft",
-      "downloadUrl": "https://openuse.app/apps/vectorcraft",
-      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -2076,25 +2901,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-anytype",
-      "title": "Anytype",
-      "category": "productivity",
-      "kind": "app",
-      "platform": [
-        "macOS",
-        "Linux",
-        "Windows"
-      ],
-      "description": "Build a local-first personal knowledge base with end-to-end encryption",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/anytype",
-      "downloadUrl": "https://openuse.app/apps/anytype",
-      "license": "ASAL-1.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-frigate",
       "title": "Frigate",
       "category": "system",
@@ -2106,47 +2912,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/frigate",
       "downloadUrl": "https://openuse.app/apps/frigate",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-figcraft",
-      "title": "FigCraft",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source interface design and prototyping tool",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/figcraft",
-      "downloadUrl": "https://openuse.app/apps/figcraft",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-super-productivity",
-      "title": "Super Productivity",
-      "category": "productivity",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS",
-        "Web"
-      ],
-      "description": "Track time, manage tasks, and plan your day with local-first privacy",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/super-productivity",
-      "downloadUrl": "https://openuse.app/apps/super-productivity",
       "license": "MIT",
       "licenseUrl": null,
       "verified": false,
@@ -2204,63 +2969,6 @@
       "sourceUrl": "https://openuse.app/apps/karakeep",
       "downloadUrl": "https://openuse.app/apps/karakeep",
       "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-ollama",
-      "title": "Ollama",
-      "category": "local-ai",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Run large language models locally with one command",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/ollama",
-      "downloadUrl": "https://openuse.app/apps/ollama",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-learnharness",
-      "title": "LearnHarness",
-      "category": "productivity",
-      "kind": "app",
-      "platform": [
-        "Linux",
-        "macOS",
-        "Windows"
-      ],
-      "description": "AI tutor app that plans and teaches lessons from what you already know",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/learnharness",
-      "downloadUrl": "https://openuse.app/apps/learnharness",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-teams-for-linux",
-      "title": "Teams for Linux",
-      "category": "communication",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Unofficial Microsoft Teams client for Linux, with tray and notifications",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/teams-for-linux",
-      "downloadUrl": "https://openuse.app/apps/teams-for-linux",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -2382,25 +3090,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-calibre",
-      "title": "calibre",
-      "category": "office",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "All-in-one e-book manager, converter and reader",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/calibre",
-      "downloadUrl": "https://openuse.app/apps/calibre",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-elephant-goldfish-model",
       "title": "Elephant-Goldfish Model",
       "category": "ai-coding",
@@ -2505,26 +3194,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/musescore",
       "downloadUrl": "https://openuse.app/apps/musescore",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-drawio",
-      "title": "draw.io",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Web"
-      ],
-      "description": "Free diagramming app for flowcharts, UML and network diagrams",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/drawio",
-      "downloadUrl": "https://openuse.app/apps/drawio",
       "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
@@ -2752,37 +3421,18 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-myip",
-      "title": "MyIP",
-      "category": "security",
+      "id": "openuse-quicklook",
+      "title": "QuickLook",
+      "category": "system",
       "kind": "app",
       "platform": [
-        "Web"
+        "Windows"
       ],
-      "description": "Self-hosted IP toolbox: IP lookup, leak tests, speed test, DNS and Whois",
+      "description": "Press Space in File Explorer to preview files, like Quick Look on macOS",
       "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/myip",
-      "downloadUrl": "https://openuse.app/apps/myip",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-dbeaver",
-      "title": "DBeaver",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Free universal database tool for almost every SQL database",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/dbeaver",
-      "downloadUrl": "https://openuse.app/apps/dbeaver",
-      "license": "Apache-2.0",
+      "sourceUrl": "https://openuse.app/apps/quicklook",
+      "downloadUrl": "https://openuse.app/apps/quicklook",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -2834,25 +3484,6 @@
       "sourceUrl": "https://chromewebstore.google.com/detail/obsidian-web-clipper/cnjifjpddelmedmihgijeibhnjfabmlf",
       "downloadUrl": "https://chromewebstore.google.com/detail/obsidian-web-clipper/cnjifjpddelmedmihgijeibhnjfabmlf",
       "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-effectcraft",
-      "title": "EffectCraft",
-      "category": "media",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Motion graphics and visual effects compositor",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/effectcraft",
-      "downloadUrl": "https://openuse.app/apps/effectcraft",
-      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -2913,44 +3544,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-cadcraft",
-      "title": "CADCraft",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "2D and 3D CAD with the command-line workflow you know",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/cadcraft",
-      "downloadUrl": "https://openuse.app/apps/cadcraft",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-designcraft",
-      "title": "DesignCraft",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Desktop publishing and page layout studio",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/designcraft",
-      "downloadUrl": "https://openuse.app/apps/designcraft",
-      "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-deckcraft",
       "title": "DeckCraft",
       "category": "office",
@@ -2965,25 +3558,6 @@
       "sourceUrl": "https://openuse.app/apps/deckcraft",
       "downloadUrl": "https://openuse.app/apps/deckcraft",
       "license": "Apache-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-orcaslicer",
-      "title": "OrcaSlicer",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Feature-rich 3D printing slicer for Bambu, Prusa, Voron, Creality and more",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/orcaslicer",
-      "downloadUrl": "https://openuse.app/apps/orcaslicer",
-      "license": "AGPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3028,23 +3602,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-puremac",
-      "title": "PureMac",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Free, open-source Mac cleaner with zero telemetry",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/puremac",
-      "downloadUrl": "https://openuse.app/apps/puremac",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-vesktop",
       "title": "Vesktop",
       "category": "communication",
@@ -3058,23 +3615,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/vesktop",
       "downloadUrl": "https://openuse.app/apps/vesktop",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-ublock-origin",
-      "title": "uBlock Origin",
-      "category": "ext-privacy",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Efficient content blocker for ads, trackers and malicious sites",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://addons.mozilla.org/addon/ublock-origin/",
-      "downloadUrl": "https://addons.mozilla.org/addon/ublock-origin/",
       "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
@@ -3127,23 +3667,6 @@
       "sourceUrl": "https://openuse.app/apps/karabiner-elements",
       "downloadUrl": "https://openuse.app/apps/karabiner-elements",
       "license": "Unlicense",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-supabase-mcp",
-      "title": "Supabase MCP Server",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "MCP server that lets AI assistants work with your Supabase projects and data",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://supabase.com/docs/guides/getting-started/mcp",
-      "downloadUrl": "https://supabase.com/docs/guides/getting-started/mcp",
-      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3204,43 +3727,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-shattered-pixel-dungeon",
-      "title": "Shattered Pixel Dungeon",
-      "category": "game-rpg",
-      "kind": "game",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android"
-      ],
-      "description": "Pixel-art roguelike dungeon crawler with random levels and hundreds of items",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/shattered-pixel-dungeon",
-      "downloadUrl": "https://openuse.app/apps/shattered-pixel-dungeon",
-      "license": "GPL-3.0-or-later",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-plane",
-      "title": "Plane",
-      "category": "productivity",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Track issues, cycles and roadmaps for your team, with the data on your servers",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/plane",
-      "downloadUrl": "https://openuse.app/apps/plane",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-insomnia",
       "title": "Insomnia",
       "category": "dev-tools",
@@ -3273,23 +3759,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/bruno",
       "downloadUrl": "https://openuse.app/apps/bruno",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-github-mcp-server",
-      "title": "GitHub MCP Server",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "GitHub's official MCP server for repos, issues, pull requests and Actions",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md",
-      "downloadUrl": "https://github.com/github/github-mcp-server/blob/main/docs/installation-guides/install-claude.md",
       "license": "MIT",
       "licenseUrl": null,
       "verified": false,
@@ -3334,23 +3803,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-stylus",
-      "title": "Stylus",
-      "category": "ext-productivity",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Restyle websites with CSS themes, with no analytics or tracking",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne",
-      "downloadUrl": "https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-freshrss",
       "title": "FreshRSS",
       "category": "office",
@@ -3381,23 +3833,6 @@
       "sourceUrl": "https://openuse.app/apps/kitty",
       "downloadUrl": "https://openuse.app/apps/kitty",
       "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-hidden-bar",
-      "title": "Hidden Bar",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Hide menu bar icons on your Mac to keep it tidy",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/hidden-bar",
-      "downloadUrl": "https://openuse.app/apps/hidden-bar",
-      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3516,40 +3951,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-floccus",
-      "title": "floccus",
-      "category": "ext-productivity",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Sync browser bookmarks privately across browsers and devices",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://chromewebstore.google.com/detail/fnaicdffflnofjppbagibeoednhnbjhg",
-      "downloadUrl": "https://chromewebstore.google.com/detail/fnaicdffflnofjppbagibeoednhnbjhg",
-      "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-rectangle",
-      "title": "Rectangle",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Snap and resize windows on macOS with keyboard shortcuts",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/rectangle",
-      "downloadUrl": "https://openuse.app/apps/rectangle",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-gyroflow",
       "title": "Gyroflow",
       "category": "graphics",
@@ -3565,27 +3966,6 @@
       "sourceUrl": "https://openuse.app/apps/gyroflow",
       "downloadUrl": "https://openuse.app/apps/gyroflow",
       "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-joplin",
-      "title": "Joplin",
-      "category": "productivity",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS"
-      ],
-      "description": "Private note-taking with Markdown and end-to-end encrypted sync",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/joplin",
-      "downloadUrl": "https://openuse.app/apps/joplin",
-      "license": "AGPL-3.0-or-later",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3627,23 +4007,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-immich",
-      "title": "Immich",
-      "category": "media",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Self-hosted photo and video library with phone backup, face search and sharing",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/immich",
-      "downloadUrl": "https://openuse.app/apps/immich",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-ibm-plex-sans",
       "title": "IBM Plex Sans",
       "category": "asset-fonts",
@@ -3656,27 +4019,6 @@
       "sourceUrl": "https://openuse.app/apps/ibm-plex-sans",
       "downloadUrl": "https://openuse.app/apps/ibm-plex-sans",
       "license": "OFL-1.1",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-cryptomator",
-      "title": "Cryptomator",
-      "category": "security",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS"
-      ],
-      "description": "Encrypt your files before they reach the cloud",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/cryptomator",
-      "downloadUrl": "https://openuse.app/apps/cryptomator",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3719,23 +4061,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-dockdoor",
-      "title": "DockDoor",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Live window previews and Alt+Tab switching for the macOS Dock",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/dockdoor",
-      "downloadUrl": "https://openuse.app/apps/dockdoor",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-rufus",
       "title": "Rufus",
       "category": "system",
@@ -3748,26 +4073,6 @@
       "sourceUrl": "https://openuse.app/apps/rufus",
       "downloadUrl": "https://openuse.app/apps/rufus",
       "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-osu",
-      "title": "osu!",
-      "category": "game-platformer",
-      "kind": "game",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android"
-      ],
-      "description": "Free rhythm game: click circles to the beat in four modes, solo or online",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/osu",
-      "downloadUrl": "https://openuse.app/apps/osu",
-      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3825,40 +4130,6 @@
       "sourceUrl": "https://openuse.app/apps/optiscaler",
       "downloadUrl": "https://openuse.app/apps/optiscaler",
       "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-gitea",
-      "title": "Gitea",
-      "category": "dev-tools",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Self-hosted Git service for code, issues, reviews, packages and CI/CD",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/gitea",
-      "downloadUrl": "https://openuse.app/apps/gitea",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-linearmouse",
-      "title": "LinearMouse",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "macOS"
-      ],
-      "description": "Customize mouse and trackpad behavior on the Mac",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/linearmouse",
-      "downloadUrl": "https://openuse.app/apps/linearmouse",
-      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -3960,25 +4231,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-openttd",
-      "title": "OpenTTD",
-      "category": "game-simulation",
-      "kind": "game",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Open-source transport simulation: build road, rail, air and sea networks",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/openttd",
-      "downloadUrl": "https://openuse.app/apps/openttd",
-      "license": "GPL-2.0-only",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-putty",
       "title": "PuTTY",
       "category": "dev-tools",
@@ -4031,25 +4283,6 @@
       "sourceUrl": "https://openuse.app/apps/inkscape",
       "downloadUrl": "https://openuse.app/apps/inkscape",
       "license": "GPL-2.0-or-later",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-kdenlive",
-      "title": "Kdenlive",
-      "category": "media",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Free, open-source multi-track video editor",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/kdenlive",
-      "downloadUrl": "https://openuse.app/apps/kdenlive",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -4200,25 +4433,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-kicad",
-      "title": "KiCad",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Professional open-source electronics design suite for schematics and PCBs",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/kicad",
-      "downloadUrl": "https://openuse.app/apps/kicad",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-rancher-desktop",
       "title": "Rancher Desktop",
       "category": "dev-tools",
@@ -4286,25 +4500,6 @@
       "sourceUrl": "https://github.com/firecrawl/firecrawl-mcp-server#installation",
       "downloadUrl": "https://github.com/firecrawl/firecrawl-mcp-server#installation",
       "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-clash-verge-rev",
-      "title": "Clash Verge Rev",
-      "category": "security",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Modern desktop proxy client with an intuitive graphical interface",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/clash-verge-rev",
-      "downloadUrl": "https://openuse.app/apps/clash-verge-rev",
-      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -4389,23 +4584,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-vaultwarden",
-      "title": "Vaultwarden",
-      "category": "security",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Lightweight self-hosted password manager compatible with Bitwarden apps",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/vaultwarden",
-      "downloadUrl": "https://openuse.app/apps/vaultwarden",
-      "license": "AGPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-macshot",
       "title": "macshot",
       "category": "productivity",
@@ -4472,25 +4650,6 @@
       "source": "OpenUse catalog",
       "sourceUrl": "https://openuse.app/apps/vscodium",
       "downloadUrl": "https://openuse.app/apps/vscodium",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-space-station-14",
-      "title": "Space Station 14",
-      "category": "game-simulation",
-      "kind": "game",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "A multiplayer sandbox where you run a space station and its chaos",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/space-station-14",
-      "downloadUrl": "https://openuse.app/apps/space-station-14",
       "license": "MIT",
       "licenseUrl": null,
       "verified": false,
@@ -4564,23 +4723,6 @@
       "sourceUrl": "https://openuse.app/apps/jellyfin",
       "downloadUrl": "https://openuse.app/apps/jellyfin",
       "license": "GPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-nanazip",
-      "title": "NanaZip",
-      "category": "system",
-      "kind": "app",
-      "platform": [
-        "Windows"
-      ],
-      "description": "7-Zip, rebuilt for the modern Windows 11 experience",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/nanazip",
-      "downloadUrl": "https://openuse.app/apps/nanazip",
-      "license": "MIT",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -4901,27 +5043,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-dusklight",
-      "title": "Dusklight",
-      "category": "game-action",
-      "kind": "game",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Android",
-        "iOS"
-      ],
-      "description": "Unofficial reimplementation of Twilight Princess for PC and mobile",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/dusklight",
-      "downloadUrl": "https://openuse.app/apps/dusklight",
-      "license": "CC0-1.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-xournalpp",
       "title": "Xournal++",
       "category": "office",
@@ -5176,23 +5297,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-imageglass",
-      "title": "ImageGlass",
-      "category": "graphics",
-      "kind": "app",
-      "platform": [
-        "Windows"
-      ],
-      "description": "Fast, modern image viewer for 90+ formats",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/imageglass",
-      "downloadUrl": "https://openuse.app/apps/imageglass",
-      "license": "GPL-3.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-applite",
       "title": "Applite",
       "category": "system",
@@ -5428,23 +5532,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-figma-context-mcp",
-      "title": "Framelink MCP for Figma",
-      "category": "ai-mcp",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "MCP server that gives AI coding agents layout and style data from Figma files",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://www.framelink.ai/docs/quickstart",
-      "downloadUrl": "https://www.framelink.ai/docs/quickstart",
-      "license": "MIT",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-multi-account-containers",
       "title": "Firefox Multi-Account Containers",
       "category": "ext-privacy",
@@ -5457,25 +5544,6 @@
       "sourceUrl": "https://addons.mozilla.org/firefox/addon/multi-account-containers/",
       "downloadUrl": "https://addons.mozilla.org/firefox/addon/multi-account-containers/",
       "license": "MPL-2.0",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
-      "id": "openuse-handbrake",
-      "title": "HandBrake",
-      "category": "media",
-      "kind": "app",
-      "platform": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "description": "Convert videos from nearly any format to modern codecs",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/handbrake",
-      "downloadUrl": "https://openuse.app/apps/handbrake",
-      "license": "GPL-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -5680,6 +5748,23 @@
       "sourceUrl": "https://openuse.app/apps/widelands",
       "downloadUrl": "https://openuse.app/apps/widelands",
       "license": "GPL-2.0-or-later",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-squirrel",
+      "title": "Squirrel",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Rime-based Chinese input method for macOS, fully customizable",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/squirrel",
+      "downloadUrl": "https://openuse.app/apps/squirrel",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -6199,23 +6284,6 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
-      "id": "openuse-noto-sans",
-      "title": "Noto Sans",
-      "category": "asset-fonts",
-      "kind": "app",
-      "platform": [
-        "Web"
-      ],
-      "description": "Google's humanist sans for Latin, Greek and Cyrillic, the core of the Noto family",
-      "source": "OpenUse catalog",
-      "sourceUrl": "https://openuse.app/apps/noto-sans",
-      "downloadUrl": "https://openuse.app/apps/noto-sans",
-      "license": "OFL-1.1",
-      "licenseUrl": null,
-      "verified": false,
-      "status": "catalog_metadata_only_review_required"
-    },
-    {
       "id": "openuse-heroicons",
       "title": "Heroicons",
       "category": "asset-icons",
@@ -6569,6 +6637,24 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-2fas-auth",
+      "title": "2FAS Auth",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Open-source two-factor authenticator with backups and offline codes",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/2fas-auth",
+      "downloadUrl": "https://openuse.app/apps/2fas-auth",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-subspaceaudio-5-chiptunes-action",
       "title": "5 Chiptunes (Action)",
       "category": "asset-music",
@@ -6615,6 +6701,57 @@
       "sourceUrl": "https://openuse.app/apps/ai-for-beginners",
       "downloadUrl": "https://openuse.app/apps/ai-for-beginners",
       "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-aegis",
+      "title": "Aegis Authenticator",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Two-step verification app for HOTP and TOTP codes, with an encrypted vault",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/aegis",
+      "downloadUrl": "https://openuse.app/apps/aegis",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-ankidroid",
+      "title": "AnkiDroid",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Open-source flashcard app with spaced repetition that syncs with AnkiWeb",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/ankidroid",
+      "downloadUrl": "https://openuse.app/apps/ankidroid",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-antennapod",
+      "title": "AntennaPod",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Open-source podcast manager and player with automatic downloads and sleep timer",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/antennapod",
+      "downloadUrl": "https://openuse.app/apps/antennapod",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -6824,6 +6961,41 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-bluesky",
+      "title": "Bluesky",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Social app with community-built feeds, content filters and no ads",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/bluesky",
+      "downloadUrl": "https://openuse.app/apps/bluesky",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-briar",
+      "title": "Briar",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Private messenger with no central server, syncing over Tor, Bluetooth or Wi-Fi",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/briar",
+      "downloadUrl": "https://openuse.app/apps/briar",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-build-your-own-x",
       "title": "Build Your Own X",
       "category": "build-your-own",
@@ -6836,6 +7008,23 @@
       "sourceUrl": "https://openuse.app/apps/build-your-own-x",
       "downloadUrl": "https://openuse.app/apps/build-your-own-x",
       "license": "See repository",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-catima",
+      "title": "Catima",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Open-source app to store loyalty cards and codes as barcodes, offline",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/catima",
+      "downloadUrl": "https://openuse.app/apps/catima",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -6875,6 +7064,42 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-collabora-office",
+      "title": "Collabora Office",
+      "category": "office",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Open-source office suite for editing documents, spreadsheets and presentations",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/collabora-office",
+      "downloadUrl": "https://openuse.app/apps/collabora-office",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-delta-chat",
+      "title": "Delta Chat",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Decentralized, end-to-end encrypted messenger that needs no phone number",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/delta-chat",
+      "downloadUrl": "https://openuse.app/apps/delta-chat",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-developer-roadmap",
       "title": "Developer Roadmap",
       "category": "roadmaps",
@@ -6909,6 +7134,42 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-element-x",
+      "title": "Element X",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Encrypted chat and video calls built on the open Matrix standard",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/element-x",
+      "downloadUrl": "https://openuse.app/apps/element-x",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-ente-auth",
+      "title": "Ente Auth",
+      "category": "security",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Two-factor authenticator app with end-to-end encrypted backups",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/ente-auth",
+      "downloadUrl": "https://openuse.app/apps/ente-auth",
+      "license": "AGPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-north-fantasy-music-and-drum-loops",
       "title": "Fantasy Music and Drum Loops Pack",
       "category": "asset-music",
@@ -6921,6 +7182,23 @@
       "sourceUrl": "https://openuse.app/apps/north-fantasy-music-and-drum-loops",
       "downloadUrl": "https://openuse.app/apps/north-fantasy-music-and-drum-loops",
       "license": "CC-BY-4.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-feeder",
+      "title": "Feeder",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Open-source RSS, Atom and JSON Feed reader for Android with offline reading",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/feeder",
+      "downloadUrl": "https://openuse.app/apps/feeder",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -6945,6 +7223,24 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-firefox-focus",
+      "title": "Firefox Focus",
+      "category": "browsers",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Privacy browser that blocks ads and trackers and erases history with one tap",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/firefox-focus",
+      "downloadUrl": "https://openuse.app/apps/firefox-focus",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-fluent-emoji",
       "title": "Fluent Emoji",
       "category": "asset-images",
@@ -6957,6 +7253,40 @@
       "sourceUrl": "https://openuse.app/apps/fluent-emoji",
       "downloadUrl": "https://openuse.app/apps/fluent-emoji",
       "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-fossify-file-manager",
+      "title": "Fossify File Manager",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Open-source Android file manager with compression, storage analysis and locks",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/fossify-file-manager",
+      "downloadUrl": "https://openuse.app/apps/fossify-file-manager",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-fossify-gallery",
+      "title": "Fossify Gallery",
+      "category": "media",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Private photo and video gallery with EXIF stripping, app lock and a recycle bin",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/fossify-gallery",
+      "downloadUrl": "https://openuse.app/apps/fossify-gallery",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -7195,6 +7525,24 @@
       "sourceUrl": "https://openuse.app/apps/javascript-algorithms",
       "downloadUrl": "https://openuse.app/apps/javascript-algorithms",
       "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-kde-connect",
+      "title": "KDE Connect",
+      "category": "file-transfer",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Links phone and computer for shared clipboard, file transfer and remote input",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/kde-connect",
+      "downloadUrl": "https://openuse.app/apps/kde-connect",
+      "license": "GPL-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -7472,6 +7820,24 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-kiwix",
+      "title": "Kiwix",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Offline browser for free educational content, no internet connection needed",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/kiwix",
+      "downloadUrl": "https://openuse.app/apps/kiwix",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-llm-course",
       "title": "LLM Course",
       "category": "ai-learning",
@@ -7540,6 +7906,24 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-lichess",
+      "title": "Lichess",
+      "category": "game-strategy",
+      "kind": "game",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Free, open-source chess app for online and offline games, puzzles and analysis",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/lichess",
+      "downloadUrl": "https://openuse.app/apps/lichess",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-ml-for-beginners",
       "title": "Machine Learning for Beginners",
       "category": "books-courses",
@@ -7552,6 +7936,41 @@
       "sourceUrl": "https://openuse.app/apps/ml-for-beginners",
       "downloadUrl": "https://openuse.app/apps/ml-for-beginners",
       "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-mastodon",
+      "title": "Mastodon",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Official Mastodon client for the fediverse with a chronological feed",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/mastodon",
+      "downloadUrl": "https://openuse.app/apps/mastodon",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-material-files",
+      "title": "Material Files",
+      "category": "system",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Open-source Material Design file manager with root, archive and NAS support",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/material-files",
+      "downloadUrl": "https://openuse.app/apps/material-files",
+      "license": "GPL-3.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -7591,6 +8010,23 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-onion-browser",
+      "title": "Onion Browser",
+      "category": "browsers",
+      "kind": "app",
+      "platform": [
+        "iOS"
+      ],
+      "description": "Tor-powered web browser for iPhone and iPad",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/onion-browser",
+      "downloadUrl": "https://openuse.app/apps/onion-browser",
+      "license": "BSD-style",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-open-peeps",
       "title": "Open Peeps",
       "category": "asset-images",
@@ -7620,6 +8056,24 @@
       "sourceUrl": "https://openuse.app/apps/ragnar-random-orchestral-world-music",
       "downloadUrl": "https://openuse.app/apps/ragnar-random-orchestral-world-music",
       "license": "CC0-1.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-organic-maps",
+      "title": "Organic Maps",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Offline maps and turn-by-turn navigation based on OpenStreetMap",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/organic-maps",
+      "downloadUrl": "https://openuse.app/apps/organic-maps",
+      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"
@@ -7880,6 +8334,57 @@
       "status": "catalog_metadata_only_review_required"
     },
     {
+      "id": "openuse-tor-browser",
+      "title": "Tor Browser",
+      "category": "browsers",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Privacy browser that routes traffic through Tor and isolates each website",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/tor-browser",
+      "downloadUrl": "https://openuse.app/apps/tor-browser",
+      "license": "MPL-2.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-trail-sense",
+      "title": "Trail Sense",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Offline outdoor toolkit for hiking with compass, beacons, backtrack and weather",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/trail-sense",
+      "downloadUrl": "https://openuse.app/apps/trail-sense",
+      "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-tusky",
+      "title": "Tusky",
+      "category": "communication",
+      "kind": "app",
+      "platform": [
+        "Android"
+      ],
+      "description": "Lightweight open-source Mastodon client for Android with lists and drafts",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/tusky",
+      "downloadUrl": "https://openuse.app/apps/tusky",
+      "license": "GPL-3.0",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
       "id": "openuse-vimium",
       "title": "Vimium",
       "category": "ext-productivity",
@@ -7926,6 +8431,24 @@
       "sourceUrl": "https://openuse.app/apps/web-dev-for-beginners",
       "downloadUrl": "https://openuse.app/apps/web-dev-for-beginners",
       "license": "MIT",
+      "licenseUrl": null,
+      "verified": false,
+      "status": "catalog_metadata_only_review_required"
+    },
+    {
+      "id": "openuse-wikipedia",
+      "title": "Wikipedia",
+      "category": "productivity",
+      "kind": "app",
+      "platform": [
+        "iOS",
+        "Android"
+      ],
+      "description": "Free, ad-free Wikipedia reader with articles in over 300 languages",
+      "source": "OpenUse catalog",
+      "sourceUrl": "https://openuse.app/apps/wikipedia",
+      "downloadUrl": "https://openuse.app/apps/wikipedia",
+      "license": "Apache-2.0",
       "licenseUrl": null,
       "verified": false,
       "status": "catalog_metadata_only_review_required"

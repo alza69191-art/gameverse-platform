@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T20:52:04.500Z",
+  "generatedAt": "2026-12-21T11:49:07.471Z",
   "source": "Homebrew Formulae and Cask JSON APIs",
   "sources": {
-    "formulae": 8784,
-    "casks": 7927
+    "formulae": 8800,
+    "casks": 7961
   },
-  "total": 16711,
+  "total": 16761,
   "notice": "Homebrew package metadata only. GameVerse links to upstream project homepages and Homebrew package detail pages; it does not host package binaries. Check each package's actual supported OS, licence, publisher and availability.",
   "items": [
     {
@@ -12968,6 +12968,23 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-formula-ast-bro",
+      "title": "Ast Bro",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Fast AST-based code navigation, search, rewrite, and log squeezing",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/ast-bro/",
+      "downloadUrl": "https://github.com/aeroxy/ast-bro",
+      "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-ast-grep",
       "title": "Ast Grep",
       "category": "أدوات ومكتبات للمطورين",
@@ -13739,7 +13756,7 @@
       "description": "Japanese input method editor (IME) produced by JustSystems",
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/atok/",
-      "downloadUrl": "https://www.justsystems.com/jp/products/atokmac/",
+      "downloadUrl": "https://atok.com/mac/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -13805,6 +13822,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/font-atomic-age/",
       "downloadUrl": "https://fonts.google.com/specimen/Atomic+Age",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-atomic-chat",
+      "title": "Atomic Chat",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Chat client and local inference server for large language models",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/atomic-chat/",
+      "downloadUrl": "https://atomic.chat/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -14436,6 +14469,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-auracle-x",
+      "title": "Auracle For X Series",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Control iConnectivity Audio Devices",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/auracle-x/",
+      "downloadUrl": "https://www.iconnectivity.com/auracle-x-series",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-aural",
       "title": "Aural Player",
       "category": "تطبيقات macOS",
@@ -14681,6 +14730,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/autocannon/",
       "downloadUrl": "https://github.com/mcollina/autocannon",
       "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-autoclip",
+      "title": "AutoClip Desktop",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Create video highlights and compilations with AI",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/autoclip/",
+      "downloadUrl": "https://autoclip.tv/",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -17236,6 +17301,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/backdrop/",
       "downloadUrl": "https://cindori.com/backdrop",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-backglow",
+      "title": "Backglow",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Menu bar app to control the glowing logo on the MacBook Pro",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/backglow/",
+      "downloadUrl": "https://backglow.app/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -34653,6 +34734,23 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-formula-cgreen",
+      "title": "Cgreen",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Modern, readable & portable unit testing & mocking for C and C++",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/cgreen/",
+      "downloadUrl": "https://github.com/cgreen-devs/cgreen",
+      "license": "ISC",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-cgrep",
       "title": "Cgrep",
       "category": "أدوات ومكتبات للمطورين",
@@ -35479,6 +35577,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-chatcut",
+      "title": "ChatCut",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Video editor controlled through chat",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/chatcut/",
+      "downloadUrl": "https://chatcut.io/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-chatglm",
       "title": "ChatGLM,智谱清言",
       "category": "تطبيقات macOS",
@@ -35586,6 +35700,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/chatmate-for-whatsapp/",
       "downloadUrl": "https://chatmate.io/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-chatterfly",
+      "title": "Chatterfly",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "AI voice input assistant",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/chatterfly/",
+      "downloadUrl": "https://chatterfly.tencent.com/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -36920,7 +37050,7 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/chrome-devtools-mcp/",
       "downloadUrl": "https://github.com/chromedevtools/chrome-devtools-mcp",
-      "license": "Apache-2.0",
+      "license": "BSD-3-Clause",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -40725,7 +40855,7 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/cmigemo/",
       "downloadUrl": "https://www.kaoriya.net/software/cmigemo",
-      "license": "MIT",
+      "license": "MIT AND GPL-2.0-or-later",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -46824,6 +46954,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-crossdesk",
+      "title": "CrossDesk",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Remote desktop software",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/crossdesk/",
+      "downloadUrl": "https://www.crossdesk.cn/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-crossover",
       "title": "CrossOver",
       "category": "تطبيقات macOS",
@@ -47036,6 +47182,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/cryfs/",
       "downloadUrl": "https://www.cryfs.org",
       "license": "LGPL-3.0-or-later",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-crypt",
+      "title": "Crypt",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Email client",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/crypt/",
+      "downloadUrl": "https://anoma.ly/crypt/",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -48475,6 +48637,23 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-formula-cve-lite-cli",
+      "title": "Cve Lite Cli",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Vulnerability scanner for JavaScript and TypeScript dependencies",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/cve-lite-cli/",
+      "downloadUrl": "https://owasp.org/cve-lite-cli",
+      "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-cvs",
       "title": "Cvs",
       "category": "أدوات ومكتبات للمطورين",
@@ -49625,6 +49804,39 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-darkline",
+      "title": "Darkline",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "PDF reader and editor",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/darkline/",
+      "downloadUrl": "https://anoma.ly/darkline/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-darkline-cli",
+      "title": "Darkline Cli",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Command-line tools for PDFs",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/darkline-cli/",
+      "downloadUrl": "https://anoma.ly/darkline/",
+      "license": "MIT OR Apache-2.0",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-darklua",
       "title": "Darklua",
       "category": "أدوات ومكتبات للمطورين",
@@ -50574,6 +50786,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/dbacl/",
       "downloadUrl": "https://dbacl.sourceforge.net/",
       "license": "GPL-3.0-or-later",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-dbcode",
+      "title": "DBCode",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Database client for SQL and NoSQL databases",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/dbcode/",
+      "downloadUrl": "https://dbcode.io/",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -51599,6 +51827,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/decentr/",
       "downloadUrl": "https://decentr.net/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-decimator-ucp",
+      "title": "Decimator USB Control Panel",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Utility to control and update Decimator Converters",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/decimator-ucp/",
+      "downloadUrl": "https://decimator.com/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -54283,6 +54527,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/diff-so-fancy/",
       "downloadUrl": "https://github.com/so-fancy/diff-so-fancy",
       "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-diffcode",
+      "title": "DiffCode",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Git diff viewer and commit tool",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/diffcode/",
+      "downloadUrl": "https://ihou.github.io/DiffCode/",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -58898,6 +59158,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-drivecraft",
+      "title": "DriveCraft",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Sync client for OneDrive, Dropbox, Box and other cloud storage services",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/drivecraft/",
+      "downloadUrl": "https://drivecraft.fabrizioballiano.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-drivedx",
       "title": "DriveDX",
       "category": "تطبيقات macOS",
@@ -61492,6 +61768,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-easyeda-pro",
+      "title": "EasyEDA Pro",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "PCB and schematic design tool",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/easyeda-pro/",
+      "downloadUrl": "https://pro.easyeda.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-easyeda2kicad",
       "title": "Easyeda2kicad",
       "category": "أدوات ومكتبات للمطورين",
@@ -62325,6 +62617,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/editorconfig-checker/",
       "downloadUrl": "https://editorconfig-checker.github.io/",
       "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-editroom",
+      "title": "Editroom",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Video editor",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/editroom/",
+      "downloadUrl": "https://robbietilton.com/editroom",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -65230,6 +65538,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-enttec-emu",
+      "title": "ENTTEC Emu",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Set up and manage ENTTEC DMX devices",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/enttec-emu/",
+      "downloadUrl": "https://www.enttec.com.au/product/dmx-lighting-control-software/emu-sound-to-light-controller/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-envchain",
       "title": "Envchain",
       "category": "أدوات ومكتبات للمطورين",
@@ -68039,6 +68363,23 @@
       "sourceUrl": "https://formulae.brew.sh/formula/f3d/",
       "downloadUrl": "https://f3d.app",
       "license": "BSD-3-Clause",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-f5c",
+      "title": "F5c",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Methylation calling and event alignment for nanopore sequencing data",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/f5c/",
+      "downloadUrl": "https://hasindu2008.github.io/f5c/",
+      "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -97528,7 +97869,7 @@
       "description": "Open-source desktop AI agent",
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/hermes-desktop/",
-      "downloadUrl": "https://hermes-agent.nousresearch.com/desktop",
+      "downloadUrl": "https://hermesagent.com/desktop",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -105214,6 +105555,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-inputconfig",
+      "title": "InputConfig",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Input mapper for game controllers, keyboards, mice and MIDI devices",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/inputconfig/",
+      "downloadUrl": "https://inputconfig.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-font-inria",
       "title": "Inria",
       "category": "تطبيقات macOS",
@@ -108320,7 +108677,7 @@
       "description": "Text filter to convert itex equations to MathML",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/itex2mml/",
-      "downloadUrl": "https://golem.ph.utexas.edu/~distler/blog/itex2MML.html",
+      "downloadUrl": "https://web.archive.org/web/20260929195035/https://golem.ph.utexas.edu/~distler/blog/itex2MML.html",
       "license": "Artistic-1.0-Perl OR GPL-1.0-or-later",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -115716,6 +116073,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/kettle/",
       "downloadUrl": "https://pentaho.com/products/pentaho-data-integration",
       "license": "Apache-2.0",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-kettu",
+      "title": "Kettu",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Workspace for running multiple coding agents side by side",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/kettu/",
+      "downloadUrl": "https://www.kettu.sh/",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -129065,7 +129438,7 @@
       "description": "C library to generate ICMP echo requests",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/liboping/",
-      "downloadUrl": "https://noping.cc/",
+      "downloadUrl": "https://github.com/octo/liboping",
       "license": "LGPL-2.1-or-later",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -133836,7 +134209,7 @@
       "description": "Find licenses for your project's dependencies",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/licensefinder/",
-      "downloadUrl": "https://github.com/pivotal/LicenseFinder",
+      "downloadUrl": "https://github.com/sparklemotion/license_finder",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -144736,6 +145109,23 @@
       "sourceUrl": "https://formulae.brew.sh/cask/materialcraft/",
       "downloadUrl": "https://getartcraft.com/apps/materialcraft",
       "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-materialcraft-cli",
+      "title": "Materialcraft Cli",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Headless MaterialCraft CLI and MCP server to cook, export and render materials",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/materialcraft-cli/",
+      "downloadUrl": "https://getartcraft.com/apps/materialcraft",
+      "license": "MIT OR Apache-2.0",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -156085,7 +156475,7 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/mpich/",
       "downloadUrl": "https://www.mpich.org/",
-      "license": "mpich2",
+      "license": "Apache-2.0",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -156867,6 +157257,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/msty/",
       "downloadUrl": "https://msty.app/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-msty-handy",
+      "title": "Msty Handy",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Collection of offline utilities",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/msty-handy/",
+      "downloadUrl": "https://handy.msty.ai/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -158292,6 +158698,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/mtmr/",
       "downloadUrl": "https://mtmr.app/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-myagents",
+      "title": "MyAgents",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "AI assistant and task automation workbench",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/myagents/",
+      "downloadUrl": "https://myagents.io/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -161338,6 +161760,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/nerdlog/",
       "downloadUrl": "https://dmitryfrank.com/projects/nerdlog/article",
       "license": "BSD-2-Clause",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-font-nerdwand-mono",
+      "title": "Nerdwand Mono",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Nordwand Mono patched with Nerd Fonts developer icons",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/font-nerdwand-mono/",
+      "downloadUrl": "https://github.com/tywr/Nordwand-Mono/",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -169854,8 +170292,8 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
-      "id": "homebrew-cask-ntfstool",
-      "title": "NTFSTool",
+      "id": "homebrew-cask-ntfstool-pro",
+      "title": "NTFSTool Pro",
       "category": "تطبيقات macOS",
       "kind": "app",
       "platform": [
@@ -169863,7 +170301,7 @@
       ],
       "description": "Utility that provides NTFS read and write support",
       "source": "Homebrew Cask catalogue",
-      "sourceUrl": "https://formulae.brew.sh/cask/ntfstool/",
+      "sourceUrl": "https://formulae.brew.sh/cask/ntfstool-pro/",
       "downloadUrl": "https://ntfstool.com/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
@@ -172961,6 +173399,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-omnigent",
+      "title": "Omnigent",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Run and orchestrate AI coding agents",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/omnigent/",
+      "downloadUrl": "https://omnigent.ai/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-omnigraffle",
       "title": "OmniGraffle",
       "category": "تطبيقات macOS",
@@ -173597,6 +174051,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/font-oooh-baby/",
       "downloadUrl": "https://fonts.google.com/specimen/Oooh+Baby",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-op-studio",
+      "title": "OP Studio",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Vector design, prototyping and 3D modelling tool",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/op-studio/",
+      "downloadUrl": "https://op.zseven.tech/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -180136,7 +180606,7 @@
       "description": "Packing optimization for molecular dynamics simulations",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/packmol/",
-      "downloadUrl": "https://www.ime.unicamp.br/~martinez/packmol/",
+      "downloadUrl": "https://m3g.github.io/Packmol.jl/",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -181342,6 +181812,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-parallel-code",
+      "title": "Parallel Code",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Workspace for running coding agents in parallel git worktrees",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/parallel-code/",
+      "downloadUrl": "https://parallelcode.app/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-parallel-disk-usage",
       "title": "Parallel Disk Usage",
       "category": "أدوات ومكتبات للمطورين",
@@ -182344,6 +182830,22 @@
       "sourceUrl": "https://formulae.brew.sh/formula/patchutils/",
       "downloadUrl": "https://cyberelk.net/tim/software/patchutils/",
       "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-patchy",
+      "title": "Patchy",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Layered image editor",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/patchy/",
+      "downloadUrl": "https://github.com/SethRobinson/Patchy",
+      "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -185378,6 +185880,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-mrbizarro-phosphene",
+      "title": "Phosphene",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "AI video, image, speech and music generator",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/mrbizarro-phosphene/",
+      "downloadUrl": "https://phosphene.video/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-phosphene",
       "title": "Phosphene",
       "category": "تطبيقات macOS",
@@ -187741,7 +188259,7 @@
       "description": "Terminal pixel-art office for AI coding agents",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/pixtuoid/",
-      "downloadUrl": "https://github.com/IvanWng97/pixtuoid",
+      "downloadUrl": "https://github.com/pixtuoid/pixtuoid",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -193487,7 +194005,7 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/powerlevel10k/",
       "downloadUrl": "https://github.com/romkatv/powerlevel10k",
-      "license": "MIT",
+      "license": "MIT AND GPL-3.0-or-later AND (GPL-2.0-only WITH GCC-exception-2.0)",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -198404,6 +198922,23 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-formula-pynitrokey",
+      "title": "Pynitrokey",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Python client for Nitrokey devices",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/pynitrokey/",
+      "downloadUrl": "https://github.com/Nitrokey/pynitrokey",
+      "license": "MIT OR Apache-2.0",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-pynsource",
       "title": "Pynsource",
       "category": "تطبيقات macOS",
@@ -198449,6 +198984,23 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/pyp/",
       "downloadUrl": "https://github.com/hauntsaninja/pyp",
+      "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-pyperf",
+      "title": "Pyperf",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Toolkit to run Python benchmarks",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/pyperf/",
+      "downloadUrl": "https://pyperf.readthedocs.io/en/latest/",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -198943,6 +199495,23 @@
       "sourceUrl": "https://formulae.brew.sh/formula/python-packaging/",
       "downloadUrl": "https://packaging.pypa.io/",
       "license": "Apache-2.0 OR BSD-2-Clause",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-python-sbom",
+      "title": "Python Sbom",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/python-sbom/",
+      "downloadUrl": "https://python-sbom.readthedocs.io/en/latest/",
+      "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -204597,6 +205166,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-raycast-agents",
+      "title": "Raycast Agents",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Client for AI coding agents",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/raycast-agents/",
+      "downloadUrl": "https://www.raycast.com/agents",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-raylib",
       "title": "Raylib",
       "category": "أدوات ومكتبات للمطورين",
@@ -204911,6 +205496,23 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/rbw/",
       "downloadUrl": "https://git.tozt.net/rbw",
+      "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-rclip",
+      "title": "Rclip",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Local, offline image search for the terminal",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/rclip/",
+      "downloadUrl": "https://github.com/yurijmikhalevich/rclip",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -212953,7 +213555,7 @@
       "description": "Ruby autoformatter",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/rubyfmt/",
-      "downloadUrl": "https://github.com/fables-tales/rubyfmt",
+      "downloadUrl": "https://forge.external.talenet.org/fable/rubyfmt",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -213400,6 +214002,23 @@
       "sourceUrl": "https://formulae.brew.sh/cask/runway/",
       "downloadUrl": "https://runwayml.com/",
       "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-runyte",
+      "title": "Runyte",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Terminal workspace built around a modal text editor",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/runyte/",
+      "downloadUrl": "https://runyte.com",
+      "license": "MPL-2.0",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -215372,7 +215991,7 @@
       "description": "Run AI agents isolated in a sandboxed macOS user account",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/sandvault/",
-      "downloadUrl": "https://github.com/webcoyote/sandvault",
+      "downloadUrl": "https://sandvault.codeofhonor.com",
       "license": "Apache-2.0",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -220015,6 +220634,23 @@
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/seven-kingdoms/",
       "downloadUrl": "https://7kfans.com",
+      "license": "GPL-2.0-or-later",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-seven-kingdoms-ambition",
+      "title": "Seven Kingdoms Ambition",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Real-time strategy game, based on 7K:AA by Trevor Chan of Enlight Software",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/seven-kingdoms-ambition/",
+      "downloadUrl": "https://sourceforge.net/projects/seven-kingdoms-ambition/",
       "license": "GPL-2.0-or-later",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -224872,7 +225508,7 @@
       "description": "PDF presentation tool",
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/slidepilot/",
-      "downloadUrl": "https://slidepilotapp.com/en",
+      "downloadUrl": "https://slidepilotapp.com/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -232778,7 +233414,7 @@
       "description": "Stanford NLP Group's implementation of a Named Entity Recognizer",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/stanford-ner/",
-      "downloadUrl": "https://nlp.stanford.edu/software/CRF-NER.shtml",
+      "downloadUrl": "https://stanfordnlp.github.io/CoreNLP/tools_crf_ner.html",
       "license": "GPL-2.0-or-later",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -232795,7 +233431,7 @@
       "description": "Statistical NLP parser",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/stanford-parser/",
-      "downloadUrl": "https://nlp.stanford.edu/software/lex-parser.shtml",
+      "downloadUrl": "https://stanfordnlp.github.io/CoreNLP/tools_lex_parser.html",
       "license": "GPL-2.0-or-later",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -234102,6 +234738,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-strata-files",
+      "title": "Strata Files",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Dual-pane file manager",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/strata-files/",
+      "downloadUrl": "https://stratafiles.app/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-stratoshark",
       "title": "Stratoshark",
       "category": "تطبيقات macOS",
@@ -234679,7 +235331,7 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
-      "id": "homebrew-cask-studiolinkstandalone",
+      "id": "homebrew-cask-studiolink",
       "title": "Studio Link Standalone",
       "category": "تطبيقات macOS",
       "kind": "app",
@@ -234688,7 +235340,7 @@
       ],
       "description": "SIP application to create high quality Audio over IP (AoIP) connections",
       "source": "Homebrew Cask catalogue",
-      "sourceUrl": "https://formulae.brew.sh/cask/studiolinkstandalone/",
+      "sourceUrl": "https://formulae.brew.sh/cask/studiolink/",
       "downloadUrl": "https://studio-link.de/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
@@ -236144,7 +236796,7 @@
       "description": "Hybrid synthesiser",
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/surge-xt/",
-      "downloadUrl": "https://surge-synthesizer.github.io/",
+      "downloadUrl": "https://surge-synth-team.org/surge-xt/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -236242,6 +236894,22 @@
       "source": "Homebrew Cask catalogue",
       "sourceUrl": "https://formulae.brew.sh/cask/font-suwannaphum/",
       "downloadUrl": "https://fonts.google.com/specimen/Suwannaphum",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-suzuri",
+      "title": "Suzuri",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Writing environment built on Zed",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/suzuri/",
+      "downloadUrl": "https://suzuri.ai/",
       "license": "راجع ترخيص المصدر",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -239246,6 +239914,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-tally-arbiter",
+      "title": "TallyArbiter",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Camera tally light system",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/tally-arbiter/",
+      "downloadUrl": "https://www.tallyarbiter.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-talm",
       "title": "Talm",
       "category": "أدوات ومكتبات للمطورين",
@@ -239970,6 +240654,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-tauon",
+      "title": "Tauon",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Music player",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/tauon/",
+      "downloadUrl": "https://tauonmusicbox.rocks/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-font-tauri",
       "title": "Tauri",
       "category": "تطبيقات macOS",
@@ -240014,6 +240714,39 @@
       "sourceUrl": "https://formulae.brew.sh/cask/font-taviraj/",
       "downloadUrl": "https://fonts.google.com/specimen/Taviraj",
       "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-cask-tavotto",
+      "title": "Tavotto",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Scientific figure editor",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/tavotto/",
+      "downloadUrl": "https://www.tavotto.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-taxonkit",
+      "title": "Taxonkit",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "NCBI taxonomy toolkit",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/taxonkit/",
+      "downloadUrl": "https://bioinf.shenwei.me/taxonkit/",
+      "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -242459,6 +243192,23 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-formula-terrahour",
+      "title": "Terrahour",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "World clock for the terminal with a day and night map and a 24-hour timeline",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/terrahour/",
+      "downloadUrl": "https://acoci86.github.io/terrahour/",
+      "license": "MIT",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-terrahub",
       "title": "Terrahub",
       "category": "أدوات ومكتبات للمطورين",
@@ -243268,6 +244018,23 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-formula-textql",
+      "title": "Textql",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Execute SQL against structured text like CSV or TSV",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/textql/",
+      "downloadUrl": "https://dinedal.github.io/textql/",
+      "license": "MIT AND BSD-3-Clause",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-textream",
       "title": "Textream",
       "category": "تطبيقات macOS",
@@ -243361,6 +244128,23 @@
       "sourceUrl": "https://formulae.brew.sh/cask/texturecraft/",
       "downloadUrl": "https://github.com/storytold/texturecraft",
       "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-texturecraft-cli",
+      "title": "Texturecraft Cli",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Headless TextureCraft CLI and MCP server to build, bake and export textures",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/texturecraft-cli/",
+      "downloadUrl": "https://getartcraft.com/apps/texturecraft",
+      "license": "MIT OR Apache-2.0",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
@@ -260054,6 +260838,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-vmpal",
+      "title": "VMPal",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Virtual machine manager",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/vmpal/",
+      "downloadUrl": "https://vmpal.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-cask-vmpk",
       "title": "VMPK",
       "category": "تطبيقات macOS",
@@ -261353,7 +262153,7 @@
       "description": "Vue.js language server",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/vue-language-server/",
-      "downloadUrl": "https://deepwiki.com/vuejs/language-tools",
+      "downloadUrl": "https://github.com/vuejs/language-tools",
       "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
@@ -270691,6 +271491,22 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
+      "id": "homebrew-cask-yab",
+      "title": "Yab,Yet Another Browser",
+      "category": "تطبيقات macOS",
+      "kind": "app",
+      "platform": [
+        "macOS"
+      ],
+      "description": "Web browser with built-in AI agents",
+      "source": "Homebrew Cask catalogue",
+      "sourceUrl": "https://formulae.brew.sh/cask/yab/",
+      "downloadUrl": "https://yetanotherbrowser.com/",
+      "license": "راجع ترخيص المصدر",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
       "id": "homebrew-formula-yacas",
       "title": "Yacas",
       "category": "أدوات ومكتبات للمطورين",
@@ -274007,7 +274823,7 @@
         "macOS",
         "Linux"
       ],
-      "description": "Programming language for agents with explicit effects and predictable memory",
+      "description": "AI-native machine-code development system",
       "source": "Homebrew Formula catalogue",
       "sourceUrl": "https://formulae.brew.sh/formula/zerolang/",
       "downloadUrl": "https://zerolang.ai/",
@@ -275435,23 +276251,6 @@
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
     {
-      "id": "homebrew-formula-zsh-history-enquirer",
-      "title": "Zsh History Enquirer",
-      "category": "أدوات ومكتبات للمطورين",
-      "kind": "app",
-      "platform": [
-        "macOS",
-        "Linux"
-      ],
-      "description": "Zsh plugin that enhances history search interaction",
-      "source": "Homebrew Formula catalogue",
-      "sourceUrl": "https://formulae.brew.sh/formula/zsh-history-enquirer/",
-      "downloadUrl": "https://zsh-history-enquirer.zthxxx.me",
-      "license": "MIT",
-      "verified": false,
-      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
-    },
-    {
       "id": "homebrew-formula-zsh-history-substring-search",
       "title": "Zsh History Substring Search",
       "category": "أدوات ومكتبات للمطورين",
@@ -275601,6 +276400,23 @@
       "sourceUrl": "https://formulae.brew.sh/formula/zshdb/",
       "downloadUrl": "https://github.com/Trepan-Debuggers/zshdb",
       "license": "GPL-2.0-or-later AND GPL-3.0-or-later AND HPND-sell-variant",
+      "verified": false,
+      "status": "package_manager_metadata_only_check_upstream_platform_and_license"
+    },
+    {
+      "id": "homebrew-formula-zshireki",
+      "title": "Zshireki",
+      "category": "أدوات ومكتبات للمطورين",
+      "kind": "app",
+      "platform": [
+        "macOS",
+        "Linux"
+      ],
+      "description": "Inline Zsh history search widget replacing Ctrl+R",
+      "source": "Homebrew Formula catalogue",
+      "sourceUrl": "https://formulae.brew.sh/formula/zshireki/",
+      "downloadUrl": "https://zshireki.zthxxx.me",
+      "license": "MIT",
       "verified": false,
       "status": "package_manager_metadata_only_check_upstream_platform_and_license"
     },
