@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T11:48:54.539Z",
+  "generatedAt": "2026-12-28T13:05:53.646Z",
   "sources": [
     "bobeff/open-source-games",
     "michelpereira/awesome-open-source-games"
   ],
-  "total": 547,
+  "total": 556,
   "notice": "Candidates extracted from curated lists. A listed source repository does not prove that every game or asset is distributable; check each repository, licence, assets and current releases.",
   "items": [
     {
@@ -3272,6 +3272,22 @@
       "status": "awesome_list_candidate_repository_and_assets_review_required"
     },
     {
+      "id": "awesome-game-pipeknight-drig-race-driver",
+      "title": "DRIG",
+      "category": "Racing",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/PipeKnight/drig-race-driver",
+      "downloadUrl": "https://github.com/PipeKnight/drig-race-driver",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
       "id": "awesome-game-dreamshowadventures-ludumdare29",
       "title": "Drill Bunny",
       "category": "Arcade",
@@ -3923,6 +3939,22 @@
       "source": "michelpereira/awesome-open-source-games",
       "sourceUrl": "https://github.com/frogatto/frogatto",
       "downloadUrl": "https://github.com/frogatto/frogatto",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
+      "id": "awesome-game-galleandev-gallean",
+      "title": "Gallean",
+      "category": "Strategy",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/GalleanDev/Gallean",
+      "downloadUrl": "https://github.com/GalleanDev/Gallean",
       "license": "راجع LICENSE في المستودع",
       "verified": false,
       "status": "awesome_list_candidate_repository_and_assets_review_required"
@@ -5032,6 +5064,22 @@
       "status": "awesome_list_candidate_repository_and_assets_review_required"
     },
     {
+      "id": "awesome-game-beater-studios-ligungi",
+      "title": "ligungi",
+      "category": "Boardgame",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/beater-studios/ligungi",
+      "downloadUrl": "https://github.com/beater-studios/ligungi",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
       "id": "awesome-game-gamedolphin-lost-beneath-the-surface",
       "title": "Lost! Beneath the Surface",
       "category": "Puzzle",
@@ -5544,6 +5592,22 @@
       "status": "awesome_list_candidate_repository_and_assets_review_required"
     },
     {
+      "id": "awesome-game-billpwchan-neon-zenith",
+      "title": "Neon Zenith",
+      "category": "Racing",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/billpwchan/neon-zenith",
+      "downloadUrl": "https://github.com/billpwchan/neon-zenith",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
       "id": "awesome-game-nethack-nethack",
       "title": "NetHack",
       "category": "RPG",
@@ -5699,6 +5763,22 @@
       "source": "michelpereira/awesome-open-source-games",
       "sourceUrl": "https://github.com/SFTtech/openage",
       "downloadUrl": "https://github.com/SFTtech/openage",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
+      "id": "awesome-game-h4570-openbeach",
+      "title": "OpenBeach",
+      "category": "Simulation",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/h4570/openbeach",
+      "downloadUrl": "https://github.com/h4570/openbeach",
       "license": "راجع LICENSE في المستودع",
       "verified": false,
       "status": "awesome_list_candidate_repository_and_assets_review_required"
@@ -6984,6 +7064,22 @@
       "status": "awesome_list_candidate_repository_and_assets_review_required"
     },
     {
+      "id": "awesome-game-architsch-youngjin",
+      "title": "Robot Rooms",
+      "category": "Sandbox",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/architsch/youngjin",
+      "downloadUrl": "https://github.com/architsch/youngjin",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
       "id": "awesome-game-flibitijibibo-roguelegacy1",
       "title": "Rogue Legacy",
       "category": "Just The Source",
@@ -7432,6 +7528,22 @@
       "status": "awesome_list_candidate_repository_and_assets_review_required"
     },
     {
+      "id": "awesome-game-bytesnrust-spirited-drive",
+      "title": "Spirited Drive",
+      "category": "Racing",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/BytesNRust/spirited-drive",
+      "downloadUrl": "https://github.com/BytesNRust/spirited-drive",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
       "id": "awesome-game-spring-spring",
       "title": "Spring",
       "category": "Frameworks/Engines/Libraries",
@@ -7507,6 +7619,22 @@
       "source": "michelpereira/awesome-open-source-games",
       "sourceUrl": "https://github.com/rwf93/Starbound",
       "downloadUrl": "https://github.com/rwf93/Starbound",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
+      "id": "awesome-game-armanckeser-stard",
+      "title": "Stard",
+      "category": "Strategy",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/armanckeser/stard",
+      "downloadUrl": "https://github.com/armanckeser/stard",
       "license": "راجع LICENSE في المستودع",
       "verified": false,
       "status": "awesome_list_candidate_repository_and_assets_review_required"
@@ -8531,6 +8659,22 @@
       "source": "michelpereira/awesome-open-source-games",
       "sourceUrl": "https://github.com/id-Software/Wolf3D-iOS",
       "downloadUrl": "https://github.com/id-Software/Wolf3D-iOS",
+      "license": "راجع LICENSE في المستودع",
+      "verified": false,
+      "status": "awesome_list_candidate_repository_and_assets_review_required"
+    },
+    {
+      "id": "awesome-game-soler-yang-word-ladder-bfs-solver",
+      "title": "Word Ladder BFS Solver",
+      "category": "Puzzle",
+      "kind": "game",
+      "platform": [
+        "متعدد / راجع المستودع"
+      ],
+      "description": "مرشح لعبة من قائمة ألعاب مفتوحة المصدر؛ تحقق من المستودع والإصدار والرخصة والأصول قبل النشر.",
+      "source": "michelpereira/awesome-open-source-games",
+      "sourceUrl": "https://github.com/soler-yang/word-ladder-bfs-solver",
+      "downloadUrl": "https://github.com/soler-yang/word-ladder-bfs-solver",
       "license": "راجع LICENSE في المستودع",
       "verified": false,
       "status": "awesome_list_candidate_repository_and_assets_review_required"
